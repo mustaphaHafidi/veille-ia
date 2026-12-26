@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نبض الذكاء الاصطناعي · أخبار الذكاء الاصطناعي للمطورين</title>
+<meta name="description" content="نشرة يومية قصيرة عن جديد الذكاء الاصطناعي للمطورين، بالعربية والفرنسية والإنجليزية، مع المصادر.">
+<link rel="canonical" href="https://www.dzsi.si/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="نبض الذكاء الاصطناعي">
+<meta property="og:title" content="نبض الذكاء الاصطناعي · أخبار الذكاء الاصطناعي للمطورين">
+<meta property="og:description" content="نشرة يومية قصيرة عن جديد الذكاء الاصطناعي للمطورين، بالعربية والفرنسية والإنجليزية، مع المصادر.">
+<meta property="og:url" content="https://www.dzsi.si/">
+<meta property="og:locale" content="ar_DZ">
+<meta property="og:image" content="https://www.dzsi.si/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "نبض الذكاء الاصطناعي", "url": "https://www.dzsi.si/", "inLanguage": ["ar", "fr", "en"], "alternateName": ["Le pouls de l’IA", "AI Pulse"], "description": "نشرة يومية قصيرة عن جديد الذكاء الاصطناعي للمطورين، بالعربية والفرنسية والإنجليزية، مع المصادر."}</script>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:"Plex Arabic";src:url("fonts/IBMPlexSansArabic-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("fonts/IBMPlexSansArabic-SemiBold.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("fonts/IBMPlexSansArabic-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{--sky:#E4ECF2;--ink:#1A2433;--dial:#203650;--lamp:#F2A93B;--link:#2652BE;--muted:#566479;--glass:#C7D5E2;
+--display:"Bahnschrift","DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;
+--text:"Sitka Text","Iowan Old Style",Charter,Georgia,serif;
+--arabic:"Plex Arabic","IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--sky);color:var(--ink)}
+body{margin:0;font:1.125rem/1.65 var(--text);font-variant-numeric:lining-nums;-webkit-text-size-adjust:100%}
+[dir=rtl]:not(html){font-family:var(--arabic);font-size:1.1rem;line-height:1.9}
+a{color:var(--link);text-underline-offset:.18em}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.langs{display:flex;gap:.4rem;justify-content:flex-end;margin-bottom:1rem}
+.langs button{font:500 .95rem var(--display);background:none;border:1.5px solid var(--ink);color:var(--ink);
+border-radius:2rem;padding:.2rem .8rem;cursor:pointer}
+.langs button:lang(ar){font-family:var(--arabic)}
+.langs button[aria-pressed=true]{background:var(--ink);color:#fff}
+
+.wrap{max-width:40rem;margin:0 auto;padding:clamp(2rem,6vw,4rem) 1.25rem 4rem}
+h1{font:600 clamp(2.2rem,9vw,4.6rem)/1 var(--display);font-stretch:75%;letter-spacing:-.015em;margin:0;text-wrap:balance}
+.when{font:400 1.05rem var(--display);color:var(--muted);margin:.7rem 0 .8rem}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:.5rem;margin:0 0 1.5rem}
+.menu a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:2.75rem;padding:.35rem .6rem;
+border:1.5px solid rgba(26,36,51,.28);border-radius:.6rem;background:rgba(255,255,255,.55);
+font:500 .95rem/1.35 var(--display);text-decoration:none}
+.menu a:hover{border-color:var(--link);background:#fff}
+.menu a:last-child:nth-child(odd){grid-column:1/-1}
+.state{margin-top:.6rem}
+h2{font:600 1.7rem/1.2 var(--display);font-stretch:87.5%;margin:2.75rem 0 .25rem}
+.edition>h2:first-child{margin-top:1.5rem}
+h3{font:600 1.05rem/1.3 var(--display);margin:2.1rem 0 .3rem;display:flex;align-items:center;gap:.55rem}
+h3::before{content:"";flex:none;width:2px;height:1.05em;background:var(--lamp);box-shadow:0 0 6px rgba(242,169,59,.6)}
+[dir=rtl] :is(h1,h2,h3,summary,.when,.menu a,.foot,.src,.listen){font-family:var(--arabic);font-stretch:normal;letter-spacing:0}
+[dir=rtl] h1{font-weight:700;font-size:clamp(1.75rem,8vw,3.3rem);line-height:1.3}
+[dir=rtl] h2{font-size:1.5rem;font-weight:700}
+[dir=rtl] h3{font-size:1.02rem}
+[dir=rtl] .when{font-size:1rem}
+.listen{margin:0 0 .45rem;font:500 .95rem var(--display);color:var(--muted)}
+.dial{position:relative;background:var(--dial);border-radius:1rem;padding:.9rem 0 .8rem;
+box-shadow:inset 0 -14px 28px rgba(0,0,0,.22);overflow:hidden}
+.scale{height:1.7rem;margin:0 1.25rem;opacity:.8;background:
+repeating-linear-gradient(90deg,var(--glass) 0 1px,transparent 1px 3.5rem) bottom/100% 100% no-repeat,
+repeating-linear-gradient(90deg,rgba(199,213,226,.5) 0 1px,transparent 1px .7rem) bottom/100% 45% no-repeat}
+.needle{position:absolute;top:.55rem;height:2.3rem;width:2px;margin-left:-1px;background:var(--lamp);
+box-shadow:0 0 10px rgba(242,169,59,.75);left:calc((var(--i) + .5) / var(--n) * 100%);
+transition:left .5s cubic-bezier(.3,.8,.2,1)}
+.stations{display:grid;grid-template-columns:repeat(var(--n),1fr);border:0;margin:.45rem 0 0;padding:0;min-width:0}
+.stations label{position:relative;text-align:center;cursor:pointer;padding:.3rem .25rem}
+.stations input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.stations span{font:500 1.15rem var(--display);color:rgba(199,213,226,.72);transition:color .3s,text-shadow .3s}
+.stations span:lang(ar){font:700 1.15rem/1.25 var(--arabic)}
+.stations input:checked+span{color:var(--lamp);text-shadow:0 0 14px rgba(242,169,59,.55)}
+.stations input:focus-visible+span{outline:2px solid var(--lamp);outline-offset:4px;border-radius:4px}
+.player{display:flex;align-items:center;gap:.9rem;margin-top:1rem}
+.play{flex:none;width:3.5rem;height:3.5rem;border-radius:50%;border:0;background:var(--ink);color:#fff;
+display:grid;place-items:center;cursor:pointer}
+.play:disabled,.seek:disabled{opacity:.35;cursor:not-allowed}
+.play svg{width:1.35rem;height:1.35rem;fill:currentColor}
+.play .i-pause,.play.on .i-play{display:none}
+.play.on .i-pause{display:block}
+.seek{flex:1;min-width:0;accent-color:var(--dial)}
+.time{font:500 1rem var(--display);font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.speed{font:600 .95rem var(--display);background:none;border:1.5px solid var(--ink);color:var(--ink);
+border-radius:2rem;padding:.25rem .7rem;cursor:pointer}
+.status{min-height:1.4em;margin:.4rem 0 0;font:500 1rem var(--display);color:#9A3412}
+.news{list-style:none;margin:0;padding:0}
+.news li{padding:.5rem 0}
+.news a{display:block;color:inherit;text-decoration:none}
+.news a:hover .t,.news a:focus-visible .t{text-decoration:underline;text-decoration-color:var(--lamp);
+text-decoration-thickness:2px;text-underline-offset:.25em}
+.src{display:block;font:500 .82rem/1.4 var(--display);color:var(--muted)}
+.news a .src{color:var(--link)}
+.t{display:block}
+.ideas{list-style:none;margin:.6rem 0 0;padding:1rem 1.25rem;background:#F6F9FB;
+border-inline-start:4px solid var(--lamp);border-radius:.25rem}
+.ideas li+li{margin-top:.6rem}
+details{margin-top:2.5rem}
+summary{font:500 1.05rem var(--display);color:var(--link);cursor:pointer}
+details p{margin:.8rem 0}
+.foot{margin-top:3rem;font:400 .9rem var(--display);color:var(--muted)}
+[dir=rtl] .foot{font-size:.9rem}
+.calm{margin:.6rem 0 0}
+.note{--paper:#FBF0CC;position:relative;isolation:isolate;margin:1.5rem 0 0;font-size:1rem;line-height:1.5}
+:is(.note,.cmds)::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--paper);border-radius:2px;
+box-shadow:0 1px 0 rgba(26,36,51,.06),0 14px 22px -16px rgba(26,36,51,.55)}
+:is(.note,.cmds)>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+gap:.2rem 1rem;padding:.85rem 1.1rem;font:600 1.2rem/1.25 var(--display);font-stretch:87.5%;color:var(--ink)}
+.peek{display:none;order:1;flex:0 0 100%;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+font-weight:400;font-size:.88rem;line-height:1.4;font-stretch:normal;color:var(--muted)}
+:is(.note,.cmds):not([open])>summary .peek{display:block}
+:is(.note,.cmds)>summary::-webkit-details-marker{display:none}
+:is(.note,.cmds)>summary::after{content:"";flex:none;width:.5rem;height:.5rem;border:solid var(--ink);border-width:0 2px 2px 0;
+transform:translateY(-.15rem) rotate(45deg);transition:transform .2s}
+:is(.note,.cmds)[open]>summary::after{transform:translateY(.1rem) rotate(-135deg)}
+.nb{padding:0 1.1rem 1rem}
+:is(.note,.cmds) .sub{margin:0 0 .75rem;font-size:.92rem;color:#475467}
+:is(.note,.cmds) ul{list-style:none;margin:0;padding:0}
+:is(.note,.cmds) li{padding:.7rem 0;border-top:1px solid rgba(26,36,51,.13)}
+.nh{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem}
+.nh .n{font:600 1rem/1.3 var(--display)}
+.nh a{color:var(--link);text-decoration:none}
+.nh a:hover .n,.nh a:focus-visible .n{text-decoration:underline;text-decoration-color:var(--lamp);
+text-decoration-thickness:2px;text-underline-offset:.25em}
+.nh time{flex:none;font:500 .8rem var(--display);color:var(--muted);white-space:nowrap}
+:is(.note,.cmds) p{margin:0}
+:is(.note,.cmds) .what{margin-top:.15rem;font-size:.98rem}
+.note .how{margin-top:.2rem;font-size:.9rem;color:#3B4757}
+.note .who{margin-top:.3rem;font:500 .8rem/1.35 var(--display);color:#7A4A00}
+:is(.note,.cmds) code{font:.86em Consolas,"Cascadia Mono",monospace;background:rgba(26,36,51,.08);padding:.05em .3em;
+border-radius:3px;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.note-play{display:inline-flex;align-items:center;gap:.5rem;margin:0 0 .7rem;padding-block:.4rem;padding-inline:.65rem .9rem;
+border:1.5px solid var(--ink);border-radius:2rem;background:transparent;color:var(--ink);font:600 .9rem var(--display);cursor:pointer}
+.note-play:disabled{opacity:.4;cursor:not-allowed}
+.note-play svg{width:.9rem;height:.9rem;fill:currentColor}
+.note-play .i-pause,.note-play.on .i-play{display:none}
+.note-play.on .i-pause{display:block}
+.note-play .nt{font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+[dir=rtl].note{font-size:1rem;line-height:1.75}
+[dir=rtl] :is(.note>summary,.cmds>summary,.nh .n,.nh time,.who,.note-play,.ch .tool,.ch time,.range button,.cmds .all){font-family:var(--arabic);font-stretch:normal}
+.cmds{--paper:#D3ECDD;position:relative;isolation:isolate;margin:1.5rem 0 0;font-size:1rem;line-height:1.5}
+.cmds>summary{justify-content:flex-start;gap:.2rem .6rem;font-size:1.1rem}
+.cmds>summary::after{margin-inline-start:auto}
+.cnt{font:600 .8rem/1.5 var(--display);background:var(--ink);color:#fff;border-radius:1rem;padding:0 .5rem}
+.ch{display:flex;flex-wrap:wrap;align-items:baseline;gap:.15rem .6rem}
+.ch code{font-size:.95em;font-weight:600}
+.ch .tool{font:500 .8rem var(--display);color:var(--muted)}
+.ch .tool a{color:var(--link);text-decoration:none}
+.ch time{margin-inline-start:auto;font:500 .8rem var(--display);color:var(--muted);white-space:nowrap}
+.cmds .none{font-size:.95rem;color:#3B4757}
+.cmds .warn{margin:0 0 .6rem;font-size:.9rem;color:#7A4A00}
+.range{display:flex;gap:.35rem;margin:0 0 .6rem}
+.range button,.cmds .all{font:500 .85rem var(--display);min-height:2rem;padding:.2rem .8rem;border:1.5px solid var(--ink);
+border-radius:2rem;background:transparent;color:var(--ink);cursor:pointer}
+.range button[aria-pressed=true]{background:var(--ink);color:#fff}
+.cmds .all{margin-top:.6rem}
+@media (min-width:40rem){
+.wrap{max-width:42.5rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.25rem;
+grid-template-areas:"langs langs" "head head" "radio radio" "cmds note" "body body"}
+.langs{grid-area:langs}
+.wrap>header{grid-area:head}
+.radio{grid-area:radio}
+.edition{grid-area:body}
+.cmds{grid-area:cmds;align-self:start}
+.note{grid-area:note;align-self:start}
+}
+@media (min-width:40rem) and (max-width:79.99rem){
+.wrap:not(.duo) :is(.cmds,.note){grid-column:1/-1}
+}
+@media (min-width:80rem){
+.wrap{max-width:80rem;grid-template-columns:16rem minmax(0,40rem) 16rem;column-gap:2.5rem;justify-content:center;
+grid-template-areas:"langs langs langs" "cmds head note" "cmds radio note" "cmds body note";grid-template-rows:auto auto auto 1fr}
+:is(.note,.cmds){margin-top:.4rem}
+.cmds::before{transform:rotate(-.4deg)}
+[dir=rtl].cmds::before{transform:rotate(.4deg)}
+.note::before{transform:rotate(.6deg)}
+[dir=rtl].note::before{transform:rotate(-.6deg)}
+:is(.note,.cmds)>summary{cursor:default}
+:is(.note,.cmds)>summary::after{display:none}
+}
+.dev{margin:1.5rem 0 0;padding:.9rem 1.1rem;border:1.5px solid rgba(26,36,51,.2);border-radius:.6rem;
+background:rgba(255,255,255,.55);overflow-wrap:anywhere}
+.dev h2{margin:0;font-size:1.25rem}
+.dev ul{margin:.5rem 0 0;padding-inline-start:1.2rem}
+.dev li+li{margin-top:.5rem}
+.dev p{margin:.7rem 0 0}
+.dev code{font:600 .88em Consolas,"Cascadia Mono",monospace;direction:ltr;unicode-bidi:isolate}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.needle,.stations span,:is(.note,.cmds)>summary::after{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap duo">
+<div class="langs" role="group" aria-label="Langue / اللغة / Language" dir="ltr"><button type="button" lang="ar" data-set="ar" data-dir="rtl" data-title="نبض الذكاء الاصطناعي · أخبار الذكاء الاصطناعي للمطورين" data-play="استمع" data-pause="إيقاف مؤقت" data-seek="موضع الاستماع" data-speed="سرعة القراءة" data-missing="الملف الصوتي غير موجود." data-listen="لغة الاستماع" aria-pressed="true">العربية</button><button type="button" lang="fr" data-set="fr" data-dir="ltr" data-title="Le pouls de l’IA · l’actualité IA pour les développeurs" data-play="Écouter" data-pause="Pause" data-seek="Position de lecture" data-speed="Vitesse de lecture" data-missing="Fichier audio introuvable." data-listen="Langue d’écoute" aria-pressed="false">Français</button><button type="button" lang="en" data-set="en" data-dir="ltr" data-title="AI Pulse · AI news for developers" data-play="Listen" data-pause="Pause" data-seek="Playback position" data-speed="Playback speed" data-missing="Audio file not found." data-listen="Listening language" aria-pressed="false">English</button></div>
+<header data-lang="ar" lang="ar" dir="rtl"><h1>نبض الذكاء الاصطناعي</h1><p class="when">السبت 26 ديسمبر 2026</p><nav class="menu"><a href="guide.html">دليل البداية في 5 دقائق</a><a href="pratiques.html">ممارسات جيدة</a><a href="annonces.html">الإعلانات الرسمية</a><a href="ar/">الأرشيف</a></nav></header>
+<header data-lang="fr" lang="fr" dir="ltr" hidden><h1>Le pouls de l’IA</h1><p class="when">Samedi 26 décembre 2026</p><nav class="menu"><a href="guide.html">Guide de démarrage en 5 minutes</a><a href="pratiques.html">Bonnes pratiques</a><a href="annonces.html">Annonces officielles</a><a href="fr/">Archives</a></nav></header>
+<header data-lang="en" lang="en" dir="ltr" hidden><h1>AI Pulse</h1><p class="when">Saturday, December 26, 2026</p><nav class="menu"><a href="guide.html">5-minute starter guide</a><a href="pratiques.html">Good practices</a><a href="annonces.html">Official announcements</a><a href="en/">Archive</a></nav></header>
+<section class="radio">
+<p class="listen" aria-hidden="true">لغة الاستماع</p>
+<div class="dial" dir="ltr" style="--n:3;--i:0">
+<div class="scale" aria-hidden="true"></div>
+<div class="needle" aria-hidden="true"></div>
+<fieldset class="stations"><legend class="sr">لغة الاستماع</legend>
+<label><input type="radio" name="station" value="ar" checked data-audio="flash-ar.mp3"><span lang="ar">العربية</span></label>
+<label><input type="radio" name="station" value="fr" data-audio="flash-fr.mp3"><span lang="fr">Français</span></label>
+<label><input type="radio" name="station" value="en" data-audio="flash-en.mp3"><span lang="en">English</span></label>
+</fieldset>
+</div>
+<div class="player" dir="ltr">
+<button class="play" type="button" aria-label="استمع"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<input class="seek" type="range" min="0" max="1000" value="0" aria-label="موضع الاستماع">
+<span class="time">0:00</span>
+<button class="speed" type="button" aria-label="سرعة القراءة">1×</button>
+</div>
+<p class="status" role="status"></p>
+<audio class="main-audio" preload="metadata"></audio>
+<audio class="note-audio" preload="none"></audio>
+</section>
+<details class="cmds" data-lang="ar" lang="ar" dir="rtl"><summary><span>أوامر جديدة</span><span class="cnt" data-r="30">26</span><span class="peek" data-r="3" hidden aria-hidden="true">لا أوامر جديدة في آخر 3 أيام.</span><span class="peek" data-r="30" aria-hidden="true"><bdi>Shift+Up/Down</bdi>، <bdi>/status</bdi>، <bdi>ctrl+x d</bdi>، <bdi>/code-review --stack</bdi>، <bdi>/diff</bdi>، <bdi>Ctrl+X then o</bdi>، <bdi>/fast</bdi>، <bdi>/claude-api</bdi>، <bdi>/doctor</bdi>، <bdi>/mcp login</bdi>، <bdi>/status</bdi>، <bdi>/goal</bdi>، <bdi>/statusline</bdi>، <bdi>/eval-builder</bdi>، <bdi>/desktop</bdi>، <bdi>/logout</bdi>، <bdi>/plugins</bdi>، <bdi>/diff</bdi>، <bdi>/login</bdi>، <bdi>/model</bdi>، <bdi>/background and /fork</bdi>، <bdi>/claude-api harness-audit</bdi>، <bdi>/help</bdi>، <bdi>/config</bdi>، <bdi>/code-review</bdi>، <bdi>/plugin</bdi></span></summary>
+<div class="nb"><div class="range" role="group" aria-label="الفترة" hidden><button type="button" data-range="3" aria-pressed="false">3 أيام</button><button type="button" data-range="30" aria-pressed="true">30 يومًا</button></div>
+<p class="sub" data-r="3" hidden>ما أضافته Claude Code وCodex وGemini CLI في آخر 3 أيام.</p><p class="sub" data-r="30">ما أضافته Claude Code وCodex وGemini CLI في آخر 30 يومًا.</p>
+<ul>
+<li data-age="5"><div class="ch"><code>Shift+Up/Down</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.354</bdi></a></span><time datetime="2026-12-21">21 ديسمبر</time></div><p class="what">استخدم <code>Shift+Up/Down</code> (أو <code>Ctrl+X</code> ثم <code>=</code>/<code>-</code> في Apple Terminal) لضبط مستوى الجهد على أحدث نماذج السحابة.</p></li>
+<li data-age="5"><div class="ch"><code>/status</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.354</bdi></a></span><time datetime="2026-12-21">21 ديسمبر</time></div><p class="what">يحذّر بدء التشغيل وأمر <code>/status</code> عندما يتجاوز <code>MEMORY.md</code> حد الذاكرة التلقائية البالغ 200 سطر أو 25 كيلوبايت.</p></li>
+<li data-age="8"><div class="ch"><code>ctrl+x d</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.353</bdi></a></span><time datetime="2026-12-18">18 ديسمبر</time></div><p class="what">اضغط <code>ctrl+x d</code> لرفض موقع أو أمر محظور والانتقال مباشرة إلى الطلب التالي.</p></li>
+<li data-age="9"><div class="ch"><code>/code-review --stack</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 ديسمبر</time></div><p class="what">يراجع <code>/code-review --stack</code> فرعًا والفروع المبنية عليه دفعة واحدة؛ <code>--comment</code> يرسل كل ملاحظة إلى طلب السحب الخاص بها.</p></li>
+<li data-age="9"><div class="ch"><code>/diff</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 ديسمبر</time></div><p class="what">يضيف <code>/diff</code> تبويبات للمستودعات المضافة في الجلسة، مثل ما يضاف عبر <code>/add-dir</code>، حتى لو تعددت المستودعات في مجلد واحد.</p></li>
+<li data-age="9"><div class="ch"><code>Ctrl+X then o</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.179.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.179.0</bdi></a></span><time datetime="2026-12-17">17 ديسمبر</time></div><p class="what">اضغط <code>Ctrl+X</code> ثم <code>o</code> لإخفاء الشريطين الجانبيين والتركيز على المحادثة دون فقدان مسودتك.</p></li>
+<li data-age="9"><div class="ch"><code>/fast</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 ديسمبر</time></div><p class="what">استخدم <code>/fast</code> لتفعيل الوضع السريع على Claude Models on Google Cloud مع Opus 5.5 أو أحدث إصدار من Fable، ما عدا في Claude Desktop.</p></li>
+<li data-age="9"><div class="ch"><code>/claude-api</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 ديسمبر</time></div><p class="what">في مشاريع Rust، تستخدم مهارة <code>/claude-api</code> الآن حزمة Anthropic SDK الخاصة بـ Rust بدلاً من اقتراح أوامر cURL.</p></li>
+<li data-age="9"><div class="ch"><code>/doctor</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 ديسمبر</time></div><p class="what">يحذّر <code>/doctor</code> (أو <code>claude doctor</code>) عندما تستهلك خدمة مراقبة الملفات في macOS ذاكرة كبيرة أو يكون بدء تشغيل الصدفة بطيئًا.</p></li>
+<li data-age="9"><div class="ch"><code>/mcp login</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.179.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.179.0</bdi></a></span><time datetime="2026-12-17">17 ديسمبر</time></div><p class="what">يكمل أمر <code>/mcp login</code> الآن أسماء خوادم MCP تلقائيًا أثناء تسجيل الدخول.</p></li>
+<li data-age="11"><div class="ch"><code>/status</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.178.0</bdi></a></span><time datetime="2026-12-15">15 ديسمبر</time></div><p class="what">يعرض <code>/status</code> إنفاقك الشهري لدى مزوّدي الخدمة المدعومين، ويحذّرك عند بلوغ 70% و85% من حدّك.</p></li>
+<li data-age="11"><div class="ch"><code>/goal</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.178.0</bdi></a></span><time datetime="2026-12-15">15 ديسمبر</time></div><p class="what">شغّل <code>/goal</code> وحده ثم أرسل مهمتك؛ استخدم <code>/persistent</code> لتفعيل الوضع الدائم و<code>Tab</code> لتوجيه الدور الحالي حتى أثناء السكون.</p></li>
+<li data-age="11"><div class="ch"><code>/statusline</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.178.0</bdi></a></span><time datetime="2026-12-15">15 ديسمبر</time></div><p class="what">اختر تذييلًا مخصصًا لـ MCP عبر <code>/statusline</code> في المحادثات المحلية، دون إعداد تجريبي أو إعادة تشغيل.</p></li>
+<li data-age="12"><div class="ch"><code>/eval-builder</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.347</bdi></a></span><time datetime="2026-12-14">14 ديسمبر</time></div><p class="what">تجرّب <code>/eval-builder</code> (تجريبية لخطط الدفع) أمر <code>/code-review</code> على طلبات السحب السابقة لمعرفة أثر تعديل <code>REVIEW.md</code>.</p></li>
+<li data-age="12"><div class="ch"><code>/desktop</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.347</bdi></a></span><time datetime="2026-12-14">14 ديسمبر</time></div><p class="what">ينقل <code>/desktop</code> (أو <code>claude --desktop</code>) جلستك إلى Claude Desktop بعد موافقتك، لمن يسجّل الدخول بمفتاح API أو حساب Console.</p></li>
+<li data-age="12"><div class="ch"><code>/logout</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.347</bdi></a></span><time datetime="2026-12-14">14 ديسمبر</time></div><p class="what">يحذّرك <code>/logout</code> (أو <code>claude auth logout</code>) ويذكر أسماء تسجيلات دخول خوادم MCP التي تعذّر إلغاؤها.</p></li>
+<li data-age="15"><div class="ch"><code>/plugins</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.177.0</bdi></a></span><time datetime="2026-12-11">11 ديسمبر</time></div><p class="what">ابحث عن إضافات ChatGPT المثبَّتة عبر <code>/plugins</code> في Cloud، ثم اذكرها باستخدام الإكمال التلقائي.</p></li>
+<li data-age="17"><div class="ch"><code>/diff</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.175.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.175.0</bdi></a></span><time datetime="2026-12-09">9 ديسمبر</time></div><p class="what">يعرض <code>/diff</code> الآن التغييرات المُجهّزة وغير المُجهّزة وغير المتعقَّبة في كامل مساحة العمل، حتى من مجلد فرعي.</p></li>
+<li data-age="18"><div class="ch"><code>/login</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.340</bdi></a></span><time datetime="2026-12-08">8 ديسمبر</time></div><p class="what">يضيف <code>/login</code> تسجيل الدخول بحساب Google للمؤسسات التي تستخدم Vertex AI وتُدار عبر لوحة إدارة Anthropic، بدلاً من gcloud.</p></li>
+<li data-age="19"><div class="ch"><code>/model</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.339</bdi></a></span><time datetime="2026-12-07">7 ديسمبر</time></div><p class="what">يتيح أمر <code>/model</code> الآن اختيار نموذج Haiku 5.5 على كل من Bedrock وVertex وFoundry.</p></li>
+<li data-age="19"><div class="ch"><code>/background and /fork</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.339</bdi></a></span><time datetime="2026-12-07">7 ديسمبر</time></div><p class="what">استخدم <code>/background</code> و <code>/fork</code> في وضع الكود لتشغيل مهمة في الخلفية أو لتفريع الجلسة.</p></li>
+<li data-age="23"><div class="ch"><code>/claude-api harness-audit</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.335</bdi></a></span><time datetime="2026-12-03">3 ديسمبر</time></div><p class="what">شغّل <code>/claude-api harness-audit</code> للعثور على كود وكيل مكتوب لنماذج قديمة والحصول على اقتراح تصحيح.</p></li>
+<li data-age="23"><div class="ch"><code>/help</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.336</bdi></a></span><time datetime="2026-12-03">3 ديسمبر</time></div><p class="what">استخدم البحث في <code>/help</code> للعثور بسرعة على أمر، يظهر الآن في سطر واحد.</p></li>
+<li data-age="25"><div class="ch"><code>/config</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.334" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.334</bdi></a></span><time datetime="2026-12-01">1 ديسمبر</time></div><p class="what">افتح <code>/config</code> لرؤية وتغيير حجم النافذة الذي يستخدمه الضغط التلقائي.</p></li>
+<li data-age="25"><div class="ch"><code>/code-review</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.334" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.334</bdi></a></span><time datetime="2026-12-01">1 ديسمبر</time></div><p class="what">استخدم <code>/code-review</code> لإجراء مراجعات محلية تتبع أيضاً ملفات REVIEW.md في المجلدات الأعلى.</p></li>
+<li data-age="26"><div class="ch"><code>/plugin</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.333</bdi></a></span><time datetime="2026-11-30">30 نوفمبر</time></div><p class="what">افتح <code>/plugin</code> وتفقد تبويب Built-in لرؤية الإضافات المدمجة وإعدادات القفل التي حددتها مؤسستك.</p></li>
+</ul>
+<p class="none" data-r="3" hidden>لا أوامر جديدة في آخر 3 أيام.</p><button type="button" class="all" data-r="30" data-more="عرض الكل (26)" data-less="عرض أقل" hidden>عرض الكل (26)</button></div></details>
+<details class="cmds" data-lang="fr" lang="fr" dir="ltr" hidden><summary><span>Nouvelles commandes</span><span class="cnt" data-r="30">26</span><span class="peek" data-r="3" hidden aria-hidden="true">Aucune nouvelle commande ces 3 derniers jours.</span><span class="peek" data-r="30" aria-hidden="true"><bdi>Shift+Up/Down</bdi>, <bdi>/status</bdi>, <bdi>ctrl+x d</bdi>, <bdi>/code-review --stack</bdi>, <bdi>/diff</bdi>, <bdi>Ctrl+X then o</bdi>, <bdi>/fast</bdi>, <bdi>/claude-api</bdi>, <bdi>/doctor</bdi>, <bdi>/mcp login</bdi>, <bdi>/status</bdi>, <bdi>/goal</bdi>, <bdi>/statusline</bdi>, <bdi>/eval-builder</bdi>, <bdi>/desktop</bdi>, <bdi>/logout</bdi>, <bdi>/plugins</bdi>, <bdi>/diff</bdi>, <bdi>/login</bdi>, <bdi>/model</bdi>, <bdi>/background and /fork</bdi>, <bdi>/claude-api harness-audit</bdi>, <bdi>/help</bdi>, <bdi>/config</bdi>, <bdi>/code-review</bdi>, <bdi>/plugin</bdi></span></summary>
+<div class="nb"><div class="range" role="group" aria-label="Période" hidden><button type="button" data-range="3" aria-pressed="false">3 jours</button><button type="button" data-range="30" aria-pressed="true">30 jours</button></div>
+<p class="sub" data-r="3" hidden>Ce que Claude Code, Codex et Gemini CLI ont ajouté ces 3 derniers jours.</p><p class="sub" data-r="30">Ce que Claude Code, Codex et Gemini CLI ont ajouté ces 30 derniers jours.</p>
+<ul>
+<li data-age="5"><div class="ch"><code>Shift+Up/Down</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.354</bdi></a></span><time datetime="2026-12-21">21 déc.</time></div><p class="what">Utilise <code>Shift+Up/Down</code> (ou <code>Ctrl+X</code> puis <code>=</code>/<code>-</code> sur Apple Terminal) pour régler le niveau d&#x27;effort sur les derniers modèles cloud.</p></li>
+<li data-age="5"><div class="ch"><code>/status</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.354</bdi></a></span><time datetime="2026-12-21">21 déc.</time></div><p class="what"><code>/status</code> et le démarrage avertissent si <code>MEMORY.md</code> dépasse 200 lignes ou 25 Ko, limite de la mémoire automatique.</p></li>
+<li data-age="8"><div class="ch"><code>ctrl+x d</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.353</bdi></a></span><time datetime="2026-12-18">18 déc.</time></div><p class="what">Appuie sur <code>ctrl+x d</code> pour refuser un site ou une commande bloqués et passer directement à la demande suivante.</p></li>
+<li data-age="9"><div class="ch"><code>/code-review --stack</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 déc.</time></div><p class="what"><code>/code-review --stack</code> vérifie une branche et celles sur lesquelles elle s&#x27;appuie en une fois ; <code>--comment</code> envoie chaque remarque à sa pull request.</p></li>
+<li data-age="9"><div class="ch"><code>/diff</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 déc.</time></div><p class="what"><code>/diff</code> ajoute des onglets pour les dépôts de ta session, comme ceux ajoutés avec <code>/add-dir</code>, même si plusieurs dépôts partagent un dossier.</p></li>
+<li data-age="9"><div class="ch"><code>Ctrl+X then o</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.179.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.179.0</bdi></a></span><time datetime="2026-12-17">17 déc.</time></div><p class="what">Appuie sur <code>Ctrl+X</code> puis <code>o</code> pour masquer les deux barres latérales et te concentrer sur la conversation sans perdre ton brouillon.</p></li>
+<li data-age="9"><div class="ch"><code>/fast</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 déc.</time></div><p class="what">Utilise <code>/fast</code> pour activer le mode rapide sur Claude Models on Google Cloud avec Opus 5.5 ou le dernier Fable, sauf dans Claude Desktop.</p></li>
+<li data-age="9"><div class="ch"><code>/claude-api</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 déc.</time></div><p class="what">Dans un projet Rust, l&#x27;aide <code>/claude-api</code> utilise désormais le SDK Anthropic pour Rust plutôt que de proposer des commandes cURL.</p></li>
+<li data-age="9"><div class="ch"><code>/doctor</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">17 déc.</time></div><p class="what"><code>/doctor</code> (ou <code>claude doctor</code>) signale si le service de surveillance de fichiers de macOS consomme trop de mémoire ou si ton shell démarre lentement.</p></li>
+<li data-age="9"><div class="ch"><code>/mcp login</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.179.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.179.0</bdi></a></span><time datetime="2026-12-17">17 déc.</time></div><p class="what"><code>/mcp login</code> complète désormais automatiquement les noms des serveurs MCP pendant la connexion.</p></li>
+<li data-age="11"><div class="ch"><code>/status</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.178.0</bdi></a></span><time datetime="2026-12-15">15 déc.</time></div><p class="what"><code>/status</code> affiche tes dépenses mensuelles chez les fournisseurs pris en charge et t&#x27;avertit à 70 % et 85 % de ta limite.</p></li>
+<li data-age="11"><div class="ch"><code>/goal</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.178.0</bdi></a></span><time datetime="2026-12-15">15 déc.</time></div><p class="what">Lance <code>/goal</code> seul puis envoie ta tâche ; utilise <code>/persistent</code> pour le mode persistant et <code>Tab</code> pour diriger le tour en cours, même en veille.</p></li>
+<li data-age="11"><div class="ch"><code>/statusline</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.178.0</bdi></a></span><time datetime="2026-12-15">15 déc.</time></div><p class="what">Choisis un pied de page MCP personnalisé via <code>/statusline</code> dans les discussions locales, sans réglage expérimental ni redémarrage.</p></li>
+<li data-age="12"><div class="ch"><code>/eval-builder</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.347</bdi></a></span><time datetime="2026-12-14">14 déc.</time></div><p class="what"><code>/eval-builder</code> (bêta, plans payants) teste <code>/code-review</code> sur tes anciennes pull requests pour voir si un changement de <code>REVIEW.md</code> aide.</p></li>
+<li data-age="12"><div class="ch"><code>/desktop</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.347</bdi></a></span><time datetime="2026-12-14">14 déc.</time></div><p class="what"><code>/desktop</code> (ou <code>claude --desktop</code>) copie ta session vers Claude Desktop, après ta confirmation, pour les comptes API ou Console.</p></li>
+<li data-age="12"><div class="ch"><code>/logout</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.347</bdi></a></span><time datetime="2026-12-14">14 déc.</time></div><p class="what"><code>/logout</code> (ou <code>claude auth logout</code>) t&#x27;avertit en nommant les connexions MCP qui n&#x27;ont pas pu être révoquées.</p></li>
+<li data-age="15"><div class="ch"><code>/plugins</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.177.0</bdi></a></span><time datetime="2026-12-11">11 déc.</time></div><p class="what">Recherche tes extensions ChatGPT installées avec <code>/plugins</code> sur Cloud, puis mentionne-les grâce à l&#x27;auto-complétion.</p></li>
+<li data-age="17"><div class="ch"><code>/diff</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.175.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.175.0</bdi></a></span><time datetime="2026-12-09">9 déc.</time></div><p class="what"><code>/diff</code> montre désormais les changements indexés, non indexés et non suivis de tout l&#x27;espace de travail, même depuis un sous-dossier.</p></li>
+<li data-age="18"><div class="ch"><code>/login</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.340</bdi></a></span><time datetime="2026-12-08">8 déc.</time></div><p class="what"><code>/login</code> propose la connexion Google pour les organisations Vertex AI gérées dans la console d&#x27;administration Anthropic, au lieu de gcloud.</p></li>
+<li data-age="19"><div class="ch"><code>/model</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.339</bdi></a></span><time datetime="2026-12-07">7 déc.</time></div><p class="what"><code>/model</code> propose désormais Haiku 5.5 sur Bedrock, Vertex et Foundry.</p></li>
+<li data-age="19"><div class="ch"><code>/background and /fork</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.339</bdi></a></span><time datetime="2026-12-07">7 déc.</time></div><p class="what">Utilise <code>/background</code> et <code>/fork</code> en mode Code pour lancer une tâche en arrière-plan ou dupliquer une session.</p></li>
+<li data-age="23"><div class="ch"><code>/claude-api harness-audit</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.335</bdi></a></span><time datetime="2026-12-03">3 déc.</time></div><p class="what">Lance <code>/claude-api harness-audit</code> pour repérer le code d&#x27;agent écrit pour d&#x27;anciens modèles et obtenir une correction proposée.</p></li>
+<li data-age="23"><div class="ch"><code>/help</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.336</bdi></a></span><time datetime="2026-12-03">3 déc.</time></div><p class="what">Utilise la recherche dans <code>/help</code> pour trouver rapidement une commande, affichée sur une seule ligne.</p></li>
+<li data-age="25"><div class="ch"><code>/config</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.334" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.334</bdi></a></span><time datetime="2026-12-01">1 déc.</time></div><p class="what">Ouvre <code>/config</code> pour voir et changer la taille de fenêtre utilisée par la compaction automatique.</p></li>
+<li data-age="25"><div class="ch"><code>/code-review</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.334" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.334</bdi></a></span><time datetime="2026-12-01">1 déc.</time></div><p class="what">Utilise <code>/code-review</code> pour lancer des revues locales qui suivent aussi les fichiers REVIEW.md des dossiers parents.</p></li>
+<li data-age="26"><div class="ch"><code>/plugin</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.333</bdi></a></span><time datetime="2026-11-30">30 nov.</time></div><p class="what">Ouvre <code>/plugin</code> et consulte l&#x27;onglet Built-in pour voir les extensions intégrées et les réglages verrouillés par ton organisation.</p></li>
+</ul>
+<p class="none" data-r="3" hidden>Aucune nouvelle commande ces 3 derniers jours.</p><button type="button" class="all" data-r="30" data-more="Voir tout (26)" data-less="Réduire" hidden>Voir tout (26)</button></div></details>
+<details class="cmds" data-lang="en" lang="en" dir="ltr" hidden><summary><span>New commands</span><span class="cnt" data-r="30">26</span><span class="peek" data-r="3" hidden aria-hidden="true">No new commands in the last 3 days.</span><span class="peek" data-r="30" aria-hidden="true"><bdi>Shift+Up/Down</bdi>, <bdi>/status</bdi>, <bdi>ctrl+x d</bdi>, <bdi>/code-review --stack</bdi>, <bdi>/diff</bdi>, <bdi>Ctrl+X then o</bdi>, <bdi>/fast</bdi>, <bdi>/claude-api</bdi>, <bdi>/doctor</bdi>, <bdi>/mcp login</bdi>, <bdi>/status</bdi>, <bdi>/goal</bdi>, <bdi>/statusline</bdi>, <bdi>/eval-builder</bdi>, <bdi>/desktop</bdi>, <bdi>/logout</bdi>, <bdi>/plugins</bdi>, <bdi>/diff</bdi>, <bdi>/login</bdi>, <bdi>/model</bdi>, <bdi>/background and /fork</bdi>, <bdi>/claude-api harness-audit</bdi>, <bdi>/help</bdi>, <bdi>/config</bdi>, <bdi>/code-review</bdi>, <bdi>/plugin</bdi></span></summary>
+<div class="nb"><div class="range" role="group" aria-label="Period" hidden><button type="button" data-range="3" aria-pressed="false">3 days</button><button type="button" data-range="30" aria-pressed="true">30 days</button></div>
+<p class="sub" data-r="3" hidden>What Claude Code, Codex and Gemini CLI added in the last 3 days.</p><p class="sub" data-r="30">What Claude Code, Codex and Gemini CLI added in the last 30 days.</p>
+<ul>
+<li data-age="5"><div class="ch"><code>Shift+Up/Down</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.354</bdi></a></span><time datetime="2026-12-21">Dec 21</time></div><p class="what">Use <code>Shift+Up/Down</code> (or <code>Ctrl+X</code> then <code>=</code>/<code>-</code> on Apple Terminal) to set the effort level on newest cloud models.</p></li>
+<li data-age="5"><div class="ch"><code>/status</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.354</bdi></a></span><time datetime="2026-12-21">Dec 21</time></div><p class="what"><code>/status</code> and start-up warn when <code>MEMORY.md</code> exceeds its 200-line or 25KB auto memory load limit.</p></li>
+<li data-age="8"><div class="ch"><code>ctrl+x d</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.353</bdi></a></span><time datetime="2026-12-18">Dec 18</time></div><p class="what">Press <code>ctrl+x d</code> to deny a blocked site or command and move straight to the next prompt.</p></li>
+<li data-age="9"><div class="ch"><code>/code-review --stack</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">Dec 17</time></div><p class="what"><code>/code-review --stack</code> reviews a branch and the ones it&#x27;s stacked on in one run; <code>--comment</code> sends each finding to its pull request.</p></li>
+<li data-age="9"><div class="ch"><code>/diff</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">Dec 17</time></div><p class="what"><code>/diff</code> adds tabs for your session&#x27;s repositories, such as ones added with <code>/add-dir</code>, even across several repos in one folder.</p></li>
+<li data-age="9"><div class="ch"><code>Ctrl+X then o</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.179.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.179.0</bdi></a></span><time datetime="2026-12-17">Dec 17</time></div><p class="what">Press <code>Ctrl+X</code> then <code>o</code> to hide both sidebars and focus on the conversation without losing your draft.</p></li>
+<li data-age="9"><div class="ch"><code>/fast</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">Dec 17</time></div><p class="what">Use <code>/fast</code> to enable fast mode on Claude Models on Google Cloud with Opus 5.5 or the newest Fable, except in Claude Desktop.</p></li>
+<li data-age="9"><div class="ch"><code>/claude-api</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">Dec 17</time></div><p class="what">In Rust projects, the <code>/claude-api</code> skill now uses the Anthropic SDK for Rust instead of suggesting cURL.</p></li>
+<li data-age="9"><div class="ch"><code>/doctor</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.352</bdi></a></span><time datetime="2026-12-17">Dec 17</time></div><p class="what"><code>/doctor</code> (or <code>claude doctor</code>) warns when macOS&#x27;s file-watching service uses too much memory or your shell starts slowly.</p></li>
+<li data-age="9"><div class="ch"><code>/mcp login</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.179.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.179.0</bdi></a></span><time datetime="2026-12-17">Dec 17</time></div><p class="what"><code>/mcp login</code> now autocompletes MCP server names while you log in.</p></li>
+<li data-age="11"><div class="ch"><code>/status</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.178.0</bdi></a></span><time datetime="2026-12-15">Dec 15</time></div><p class="what"><code>/status</code> shows your monthly spending for supported providers and warns you at 70% and 85% of your limit.</p></li>
+<li data-age="11"><div class="ch"><code>/goal</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.178.0</bdi></a></span><time datetime="2026-12-15">Dec 15</time></div><p class="what">Run <code>/goal</code> alone, then send your task; use <code>/persistent</code> for persistent mode and <code>Tab</code> to steer the current turn, even while asleep.</p></li>
+<li data-age="11"><div class="ch"><code>/statusline</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.178.0</bdi></a></span><time datetime="2026-12-15">Dec 15</time></div><p class="what">Choose a custom MCP footer from <code>/statusline</code> in local chats, without an experimental setting or a restart.</p></li>
+<li data-age="12"><div class="ch"><code>/eval-builder</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.347</bdi></a></span><time datetime="2026-12-14">Dec 14</time></div><p class="what"><code>/eval-builder</code> (beta on paid plans) tests <code>/code-review</code> on your past pull requests to see if a <code>REVIEW.md</code> change helps.</p></li>
+<li data-age="12"><div class="ch"><code>/desktop</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.347</bdi></a></span><time datetime="2026-12-14">Dec 14</time></div><p class="what"><code>/desktop</code> (or <code>claude --desktop</code>) copies your session to Claude Desktop, after asking you, for API key or Console accounts.</p></li>
+<li data-age="12"><div class="ch"><code>/logout</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.347</bdi></a></span><time datetime="2026-12-14">Dec 14</time></div><p class="what"><code>/logout</code> (or <code>claude auth logout</code>) warns you by naming the MCP server logins that couldn&#x27;t be revoked.</p></li>
+<li data-age="15"><div class="ch"><code>/plugins</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.177.0</bdi></a></span><time datetime="2026-12-11">Dec 11</time></div><p class="what">Search your installed ChatGPT plugins with <code>/plugins</code> in Cloud, then mention them using autocomplete.</p></li>
+<li data-age="17"><div class="ch"><code>/diff</code><span class="tool"><a href="https://github.com/openai/codex/releases/tag/rust-v0.175.0" target="_blank" rel="noopener noreferrer"><bdi>Codex rust-v0.175.0</bdi></a></span><time datetime="2026-12-09">Dec 9</time></div><p class="what"><code>/diff</code> now shows staged, unstaged, and untracked changes across the whole worktree, even from a subdirectory.</p></li>
+<li data-age="18"><div class="ch"><code>/login</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.340</bdi></a></span><time datetime="2026-12-08">Dec 8</time></div><p class="what"><code>/login</code> adds Google sign-in for Vertex AI organizations managed in Anthropic&#x27;s Enterprise Admin Console, instead of gcloud.</p></li>
+<li data-age="19"><div class="ch"><code>/model</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.339</bdi></a></span><time datetime="2026-12-07">Dec 7</time></div><p class="what"><code>/model</code> now offers Haiku 5.5 on Bedrock, Vertex and Foundry.</p></li>
+<li data-age="19"><div class="ch"><code>/background and /fork</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.339</bdi></a></span><time datetime="2026-12-07">Dec 7</time></div><p class="what">Use <code>/background</code> and <code>/fork</code> in Code Mode to run a task in the background or fork a session.</p></li>
+<li data-age="23"><div class="ch"><code>/claude-api harness-audit</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.335</bdi></a></span><time datetime="2026-12-03">Dec 3</time></div><p class="what">Run <code>/claude-api harness-audit</code> to find agent harness code written for older models and get a suggested fix.</p></li>
+<li data-age="23"><div class="ch"><code>/help</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.336</bdi></a></span><time datetime="2026-12-03">Dec 3</time></div><p class="what">Use the search in <code>/help</code> to quickly find a command, now shown as a one-line field.</p></li>
+<li data-age="25"><div class="ch"><code>/config</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.334" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.334</bdi></a></span><time datetime="2026-12-01">Dec 1</time></div><p class="what">Open <code>/config</code> to see and change the window size used by auto-compact.</p></li>
+<li data-age="25"><div class="ch"><code>/code-review</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.334" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.334</bdi></a></span><time datetime="2026-12-01">Dec 1</time></div><p class="what">Use <code>/code-review</code> to run local reviews that also follow REVIEW.md files in parent folders.</p></li>
+<li data-age="26"><div class="ch"><code>/plugin</code><span class="tool"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333" target="_blank" rel="noopener noreferrer"><bdi>Claude Code v2.1.333</bdi></a></span><time datetime="2026-11-30">Nov 30</time></div><p class="what">Open <code>/plugin</code> and check the Built-in tab to see built-in plugins and your organization&#x27;s lock settings.</p></li>
+</ul>
+<p class="none" data-r="3" hidden>No new commands in the last 3 days.</p><button type="button" class="all" data-r="30" data-more="See all (26)" data-less="Show less" hidden>See all (26)</button></div></details>
+<details class="note" data-lang="ar" lang="ar" dir="rtl"><summary><span>أبرز ما صدر</span><span class="peek" aria-hidden="true"><bdi>Claude Opus 5.6</bdi>، <bdi>GPT-Live-1.2</bdi>، <bdi>Meta Muse Video 2</bdi>، <bdi>OpenAI Skydive</bdi>، <bdi>OpenAI GPT-6.3 Astra</bdi>، <bdi>Google Nano Banana 3</bdi>، <bdi>Google Gemini 4 Argon</bdi>، <bdi>Codex Plugin for Claude Code</bdi></span></summary>
+<div class="nb"><p class="sub">الإصدارات التي تستحق انتباهك الآن، وكيف تستفيد منها.</p><button class="note-play" type="button" data-audio="essentiel-ar.mp3" data-play="استمع إلى الملخص" data-pause="إيقاف مؤقت"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span class="lbl">استمع إلى الملخص</span><span class="nt"></span></button>
+<ul>
+<li><div class="nh"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noopener noreferrer"><bdi class="n">Claude Opus 5.6</bdi></a><time datetime="2026-12-21">21 ديسمبر</time></div><p class="what">Claude Opus 5.6 و Claude Sonnet 5.6 هما النموذجان الرئيسيان الجديدان من Anthropic، بسياق يصل إلى مليون رمز، ويحلّان محل Claude Fable 5.2.</p><p class="how">استخدمهما داخل Claude Code أو عبر واجهة برمجة Anthropic باختيار النموذج <code>claude-opus-5-6</code> أو <code>claude-sonnet-5-6</code>.</p><p class="who">الوصول: نموذجان افتراضيان في معظم الخطط ولدى أغلب المزودين.</p></li>
+<li><div class="nh"><a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener noreferrer"><bdi class="n">GPT-Live-1.2</bdi></a><time datetime="2026-12-18">18 ديسمبر</time></div><p class="what">GPT-Live-1.2 يضيف الفيديو الثنائي الكامل إلى ChatGPT وواجهة برمجة OpenAI، إذ يرى المساعد ما تشاركه بينما يستمع ويرد في الوقت الفعلي.</p><p class="how">ابدأ محادثة فيديو مباشرة داخل تطبيق ChatGPT أو ادمجه عبر واجهة برمجة OpenAI في تطبيقاتك الخاصة.</p><p class="who">الوصول: راجع الإعلان الرسمي.</p></li>
+<li><div class="nh"><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" target="_blank" rel="noopener noreferrer"><bdi class="n">Meta Muse Video 2</bdi></a><time datetime="2026-12-16">16 ديسمبر</time></div><p class="what">فيديوهات حتى 30 ثانية مع الصوت</p><p class="how">في Meta AI أو Muse: صِف المشهد ثم حسّنه. متاح أيضًا في Instagram وWhatsApp وMessenger.</p><p class="who">في تطبيقات Meta، وواجهة API مدفوعة</p></li>
+<li><div class="nh"><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer"><bdi class="n">OpenAI Skydive</bdi></a><time datetime="2026-12-14">14 ديسمبر</time></div><p class="what">ChatGPT يتحكم في جهاز Mac بصوتك</p><p class="how">في تطبيق ChatGPT على Mac: قل المهمة أو اكتبها، فينقر ويكتب بدلًا منك.</p><p class="who">على Mac فقط حاليًا، مع اشتراك Pro</p></li>
+<li><div class="nh"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer"><bdi class="n">OpenAI GPT-6.3 Astra</bdi></a><time datetime="2026-12-11">11 ديسمبر</time></div><p class="what">النموذج الرئيسي الجديد في ChatGPT وCodex</p><p class="how">اختره في ChatGPT أو Codex للمهام البرمجية الطويلة. وهو يفهم الصوت والفيديو أيضًا.</p><p class="who">الاشتراكات المدفوعة (Plus فما فوق)</p></li>
+<li><div class="nh"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener noreferrer"><bdi class="n">Google Nano Banana 3</bdi></a><time datetime="2026-12-08">8 ديسمبر</time></div><p class="what">تعديل الصور عنصرًا بعنصر</p><p class="how">في تطبيق Gemini: أرسل صورة واطلب تغيير عنصر واحد فيها.</p><p class="who">مجاني في تطبيق Gemini (4 صور في المرة)</p></li>
+<li><div class="nh"><a href="https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/" target="_blank" rel="noopener noreferrer"><bdi class="n">Google Gemini 4 Argon</bdi></a><time datetime="2026-10-01">1 أكتوبر</time></div><p class="what">النموذج الرئيسي الجديد من Google</p><p class="how">في تطبيق Gemini ضمن AI Pro أو Ultra، أو عبر API للبرمجة والمهام الطويلة.</p><p class="who">اشتراكا AI Pro وUltra المدفوعان</p></li>
+<li><div class="nh"><a href="https://github.com/openai/codex-plugin-cc" target="_blank" rel="noopener noreferrer"><bdi class="n">Codex Plugin for Claude Code</bdi></a><time datetime="2026-03-30">30 مارس</time></div><p class="what">Codex يراجع شيفرتك داخل Claude Code</p><p class="how">اكتب <code>/codex:review</code> للمراجعة، و<code>/codex:rescue</code> لتكليفه بإصلاح.</p><p class="who">مجاني ومفتوح المصدر، ويكفي حساب ChatGPT مجاني.</p></li>
+</ul></div></details>
+<details class="note" data-lang="fr" lang="fr" dir="ltr" hidden><summary><span>L&#x27;essentiel du moment</span><span class="peek" aria-hidden="true"><bdi>Claude Opus 5.6</bdi>, <bdi>GPT-Live-1.2</bdi>, <bdi>Meta Muse Video 2</bdi>, <bdi>OpenAI Skydive</bdi>, <bdi>OpenAI GPT-6.3 Astra</bdi>, <bdi>Google Nano Banana 3</bdi>, <bdi>Google Gemini 4 Argon</bdi>, <bdi>Codex Plugin for Claude Code</bdi></span></summary>
+<div class="nb"><p class="sub">Les sorties qui comptent en ce moment, et comment t&#x27;en servir.</p><button class="note-play" type="button" data-audio="essentiel-fr.mp3" data-play="Écouter le résumé" data-pause="Pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span class="lbl">Écouter le résumé</span><span class="nt"></span></button>
+<ul>
+<li><div class="nh"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noopener noreferrer"><bdi class="n">Claude Opus 5.6</bdi></a><time datetime="2026-12-21">21 déc.</time></div><p class="what">Claude Opus 5.6 et Claude Sonnet 5.6 sont les nouveaux modèles phares d&#x27;Anthropic, avec jusqu&#x27;à un million de tokens de contexte, et prennent la suite de Claude Fable 5.2.</p><p class="how">Utilise-les dans Claude Code ou via l&#x27;API Anthropic en sélectionnant le modèle <code>claude-opus-5-6</code> ou <code>claude-sonnet-5-6</code>.</p><p class="who">Accès : modèles par défaut sur la plupart des offres et fournisseurs.</p></li>
+<li><div class="nh"><a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener noreferrer"><bdi class="n">GPT-Live-1.2</bdi></a><time datetime="2026-12-18">18 déc.</time></div><p class="what">GPT-Live-1.2 apporte la vidéo en duplex intégral à ChatGPT et à l&#x27;API OpenAI, l&#x27;assistant voyant ce que tu partages tout en écoutant et en répondant en temps réel.</p><p class="how">Démarre une conversation vidéo en direct dans l&#x27;app ChatGPT ou intègre-le via l&#x27;API OpenAI dans tes propres applications.</p><p class="who">Accès : voir l&#x27;annonce officielle.</p></li>
+<li><div class="nh"><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" target="_blank" rel="noopener noreferrer"><bdi class="n">Meta Muse Video 2</bdi></a><time datetime="2026-12-16">16 déc.</time></div><p class="what">Des vidéos de 30 secondes avec le son</p><p class="how">Dans Meta AI ou Muse : décris la scène, puis affine-la. Aussi dans Instagram, WhatsApp et Messenger.</p><p class="who">Dans les apps Meta ; API payante</p></li>
+<li><div class="nh"><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer"><bdi class="n">OpenAI Skydive</bdi></a><time datetime="2026-12-14">14 déc.</time></div><p class="what">ChatGPT pilote ton Mac à la voix</p><p class="how">Dans l&#x27;app ChatGPT pour Mac : dis ou écris la tâche, il clique et tape à ta place.</p><p class="who">Mac seulement pour l&#x27;instant, offre Pro</p></li>
+<li><div class="nh"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer"><bdi class="n">OpenAI GPT-6.3 Astra</bdi></a><time datetime="2026-12-11">11 déc.</time></div><p class="what">Le nouveau modèle phare de ChatGPT et Codex</p><p class="how">Choisis-le dans ChatGPT ou Codex pour les longues tâches de code. Il comprend aussi le son et la vidéo.</p><p class="who">Offres payantes (Plus et au-delà)</p></li>
+<li><div class="nh"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener noreferrer"><bdi class="n">Google Nano Banana 3</bdi></a><time datetime="2026-12-08">8 déc.</time></div><p class="what">Retouche d&#x27;image objet par objet</p><p class="how">Dans l&#x27;app Gemini : envoie une photo et demande de changer un seul objet.</p><p class="who">Gratuit dans l&#x27;app Gemini (4 images à la fois)</p></li>
+<li><div class="nh"><a href="https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/" target="_blank" rel="noopener noreferrer"><bdi class="n">Google Gemini 4 Argon</bdi></a><time datetime="2026-10-01">1 oct.</time></div><p class="what">Le nouveau modèle phare de Google</p><p class="how">Dans l&#x27;app Gemini avec AI Pro ou Ultra, ou par l&#x27;API pour le code et les tâches longues.</p><p class="who">Offres payantes AI Pro et Ultra</p></li>
+<li><div class="nh"><a href="https://github.com/openai/codex-plugin-cc" target="_blank" rel="noopener noreferrer"><bdi class="n">Codex Plugin for Claude Code</bdi></a><time datetime="2026-03-30">30 mars</time></div><p class="what">Codex relit ton code dans Claude Code</p><p class="how">Tape <code>/codex:review</code> pour une relecture, <code>/codex:rescue</code> pour lui confier une correction.</p><p class="who">Gratuit et open source ; un compte ChatGPT gratuit suffit.</p></li>
+</ul></div></details>
+<details class="note" data-lang="en" lang="en" dir="ltr" hidden><summary><span>What matters now</span><span class="peek" aria-hidden="true"><bdi>Claude Opus 5.6</bdi>, <bdi>GPT-Live-1.2</bdi>, <bdi>Meta Muse Video 2</bdi>, <bdi>OpenAI Skydive</bdi>, <bdi>OpenAI GPT-6.3 Astra</bdi>, <bdi>Google Nano Banana 3</bdi>, <bdi>Google Gemini 4 Argon</bdi>, <bdi>Codex Plugin for Claude Code</bdi></span></summary>
+<div class="nb"><p class="sub">The releases worth your time right now, and how to use them.</p><button class="note-play" type="button" data-audio="essentiel-en.mp3" data-play="Listen to the summary" data-pause="Pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span class="lbl">Listen to the summary</span><span class="nt"></span></button>
+<ul>
+<li><div class="nh"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noopener noreferrer"><bdi class="n">Claude Opus 5.6</bdi></a><time datetime="2026-12-21">Dec 21</time></div><p class="what">Claude Opus 5.6 and Claude Sonnet 5.6 are Anthropic&#x27;s new flagship models, with up to one million tokens of context, succeeding Claude Fable 5.2.</p><p class="how">Use them in Claude Code or through the Anthropic API by selecting the <code>claude-opus-5-6</code> or <code>claude-sonnet-5-6</code> model.</p><p class="who">Access: default models on most plans and providers.</p></li>
+<li><div class="nh"><a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener noreferrer"><bdi class="n">GPT-Live-1.2</bdi></a><time datetime="2026-12-18">Dec 18</time></div><p class="what">GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API, letting the assistant see what you share while listening and responding in real time.</p><p class="how">Start a live video conversation in the ChatGPT app or integrate it through the OpenAI API in your own apps.</p><p class="who">Access: see the official announcement.</p></li>
+<li><div class="nh"><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" target="_blank" rel="noopener noreferrer"><bdi class="n">Meta Muse Video 2</bdi></a><time datetime="2026-12-16">Dec 16</time></div><p class="what">30-second videos with sound</p><p class="how">In Meta AI or Muse: describe the scene, then refine it. Also in Instagram, WhatsApp and Messenger.</p><p class="who">In Meta apps; paid API</p></li>
+<li><div class="nh"><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer"><bdi class="n">OpenAI Skydive</bdi></a><time datetime="2026-12-14">Dec 14</time></div><p class="what">ChatGPT drives your Mac by voice</p><p class="how">In the ChatGPT Mac app: say or type the task, and it clicks and types for you.</p><p class="who">Mac only for now, Pro plan</p></li>
+<li><div class="nh"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer"><bdi class="n">OpenAI GPT-6.3 Astra</bdi></a><time datetime="2026-12-11">Dec 11</time></div><p class="what">The new flagship model in ChatGPT and Codex</p><p class="how">Pick it in ChatGPT or Codex for long coding tasks. It also understands audio and video.</p><p class="who">Paid plans (Plus and up)</p></li>
+<li><div class="nh"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener noreferrer"><bdi class="n">Google Nano Banana 3</bdi></a><time datetime="2026-12-08">Dec 8</time></div><p class="what">Edit an image one object at a time</p><p class="how">In the Gemini app: send a photo and ask to change a single object.</p><p class="who">Free in the Gemini app (4 images at once)</p></li>
+<li><div class="nh"><a href="https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/" target="_blank" rel="noopener noreferrer"><bdi class="n">Google Gemini 4 Argon</bdi></a><time datetime="2026-10-01">Oct 1</time></div><p class="what">Google&#x27;s new flagship model</p><p class="how">In the Gemini app with AI Pro or Ultra, or through the API for coding and long tasks.</p><p class="who">Paid AI Pro and Ultra plans</p></li>
+<li><div class="nh"><a href="https://github.com/openai/codex-plugin-cc" target="_blank" rel="noopener noreferrer"><bdi class="n">Codex Plugin for Claude Code</bdi></a><time datetime="2026-03-30">Mar 30</time></div><p class="what">Codex reviews your code inside Claude Code</p><p class="how">Type <code>/codex:review</code> for a review, <code>/codex:rescue</code> to hand it a fix.</p><p class="who">Free and open source; a free ChatGPT account is enough.</p></li>
+</ul></div></details>
+<div class="edition" data-lang="ar" lang="ar" dir="rtl">
+<section class="dev"><h2>للمطوّر</h2><p>دليل : <a href="ar/guide-un-fichier-instructions.html">ملف تعليمات واحد لـ Claude Code وCodex وGemini CLI</a></p></section>
+<h2>باختصار</h2>
+<h3>Claude Opus 5.6</h3>
+<ul class="news">
+<li><a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>artificialanalysis.ai</bdi></span><span class="t">يحتل Claude Opus 5.6 المرتبة الأولى في مؤشر الذكاء لدى Artificial Analysis.</span></a></li>
+<li><a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Simon Willison</bdi></span><span class="t">يقول Sholto Douglas من Anthropic إن Opus 5.6 ذكي جدًا لكنه حذر جدًا تجاه قواعده الخاصة، ما يبطئ الإنتاجية الداخلية.</span></a></li>
+<li><a href="https://www.youtube.com/shorts/ImwWIVOLttw" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Matthew Berman</bdi></span><span class="t">عرض Matthew Berman كيف بنى Claude لعبة متعددة اللاعبين ثلاثة ضد ثلاثة بثلاثة أوامر فقط.</span></a></li>
+</ul>
+<h3>أدوات الكود</h3>
+<ul class="news">
+<li><a href="https://latent.space/p/greptile/" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Latent Space</bdi></span><span class="t">يقول الرئيس التنفيذي لشركة Greptile إن بعض العملاء يسمحون لروبوتهم بدمج طلبات السحب دون مراجعة بشرية.</span></a></li>
+<li><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Simon Willison</bdi></span><span class="t">استخدم Simon Willison أداة Claude Code لبناء ونشر إضافة Datasette جديدة تُدعى datasette-sparklines.</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=vndWIXZtD1A" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Theo (t3.gg)</bdi></span><span class="t">ضاعفت Anthropic مؤقتًا حدود استخدام Claude Code خلال العطلة للاستفادة من معالجاتها الرسومية غير المستخدمة.</span></a></li>
+</ul>
+<h3>القواعد والبيانات</h3>
+<ul class="news">
+<li><a href="https://github.com/openai/codex/issues/70477" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>github.com</bdi></span><span class="t">أصبحت أداة Codex من OpenAI ترفض تأليف موسيقى أصلية عبر MIDI أو النوتة أو الكود.</span></a></li>
+<li><a href="https://api-docs.deepseek.com/updates/#search-api-now-supports-image-search" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>DeepSeek changelog</bdi></span><span class="t">أضافت DeepSeek دعم البحث عن الصور في واجهة البحث الخاصة بها، بنفس تكلفة البحث النصي.</span></a></li>
+<li><a href="https://news.ycombinator.com/item?id=51050528" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>news.ycombinator.com</bdi></span><span class="t">يتساءل نقاش على Hacker News عما إذا كانت Anthropic تستخدم محادثات Claude المستبعدة لتدريب نماذجها بالتعلم المعزز.</span></a></li>
+</ul>
+<h3>استخدامات عملية</h3>
+<ul class="news">
+<li><a href="https://www.youtube.com/shorts/aX4Ci62hHLI" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Matthew Berman</bdi></span><span class="t">يرى Matthew Berman أن الذكاء الاصطناعي المحلي لا يستحق العناء بعد مقارنة بالاشتراك في ChatGPT أو Claude.</span></a></li>
+<li><a href="https://www.youtube.com/shorts/0rGFaMgK-5w" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Matthew Berman</bdi></span><span class="t">يرى Matthew Berman أن الذكاء الاصطناعي أتمت الجزء الميكانيكي من مونتاج الفيديو لكن القرارات الإبداعية تبقى بشرية.</span></a></li>
+</ul>
+<h2>أفكار لك اليوم</h2>
+<ul class="ideas"><li>جرّب وكيل مراجعة كود على طريقة Greptile في مشروعك، مع الحفاظ على مراجعة بشرية قبل الدمج.</li><li>استفد من مضاعفة حدود Claude Code خلال العطلة لإنجاز إضافة شخصية صغيرة.</li><li>اختبر Claude Opus 5.6 في مهمة برمجية حقيقية لترى إن كان حذرًا أكثر من اللازم مع قواعده.</li></ul>
+<details><summary>نص النشرة كاملًا</summary><p>مرحبًا، هذا موجز الذكاء الاصطناعي ليوم السبت 26 ديسمبر 2026.</p><p>أولًا، Claude Opus 5.6 يتصدر الأخبار. بحسب Artificial Analysis، يحتل هذا النموذج من Anthropic المرتبة الأولى في مؤشر الذكاء الخاص بها. لكن بحسب Sholto Douglas من Anthropic، الذي نقل كلامه Simon Willison، فإن Opus 5.6 ذكي جدًا لكنه حذر أكثر من اللازم تجاه قواعده الخاصة، ما يبطئ الإنتاجية الداخلية. وفي عرض آخر، شاهد Matthew Berman كيف بنى Claude لعبة متعددة اللاعبين بنظام ثلاثة ضد ثلاثة من خلال ثلاثة أوامر فقط، وهي نتيجة مذهلة مقابل جهد بسيط.</p><p>ثانيًا، في جانب أدوات البرمجة. يقول الرئيس التنفيذي لشركة Greptile، Daksh Gupta، لموقع Latent Space إن بعض عملائه يسمحون بالفعل لروبوت الذكاء الاصطناعي بدمج طلبات السحب دون مراجعة بشرية. أما Simon Willison فقد استخدم Claude Code لبناء ونشر إضافة جديدة لـ Datasette تحمل اسم datasette-sparklines. ويشير Theo من t3.gg إلى أن Anthropic ضاعفت مؤقتًا حدود استخدام Claude Code خلال العطلة للاستفادة من معالجاتها الرسومية غير المستخدمة.</p><p>أما بخصوص القواعد والبيانات، فقد غيّرت OpenAI أداة Codex، التي ترفض الآن تأليف موسيقى أصلية سواء عبر MIDI أو النوتة أو الكود، وهو تغيير أثار نقاشًا واسعًا على Hacker News. من جهتها، حدّثت DeepSeek واجهة البحث الخاصة بها لتدعم البحث عن الصور بنفس تكلفة البحث النصي. وعلى Hacker News أيضًا، يتساءل نقاش نشط عما إذا كانت Anthropic تستخدم محادثات Claude المستبعدة لبناء بيئات تدريبها بالتعلم المعزز.</p><p>وأخيرًا، في جانب الاستخدامات العملية، يرى Matthew Berman أن الذكاء الاصطناعي المحلي لا يستحق العناء بعد مقارنة بالاشتراك في ChatGPT أو Claude، رغم تقديره لأهمية التحكم في البيانات. كما يشير إلى أن الذكاء الاصطناعي أتمت بالفعل الجزء الميكانيكي من مونتاج الفيديو، لكن القرارات الإبداعية لرواية القصة لا تزال بيد المحررين البشريين.</p><p>ثلاث أفكار لك اليوم. أولًا، جرّب وكيل مراجعة كود على طريقة Greptile في مشروعك الخاص، لكن احتفظ بمراجعة بشرية قبل الدمج. ثانيًا، استفد من مضاعفة حدود Claude Code لإنجاز إضافة شخصية صغيرة. ثالثًا، اختبر Claude Opus 5.6 في مهمة برمجية حقيقية لترى إن كان حذرًا أكثر من اللازم مع قواعده الخاصة.</p><p>كل الروابط موجودة في هذه الصفحة. أتمنى لك يومًا سعيدًا!</p></details>
+<p class="foot">عدد المصادر العامة المقروءة: 11. الصوت اصطناعي.</p>
+<p class="foot state">آخر جمع ناجح: 26 ديسمبر على الساعة 09:00. <a href="annonces.html">الإعلانات الرسمية</a></p>
+</div>
+<div class="edition" data-lang="fr" lang="fr" dir="ltr" hidden>
+<section class="dev"><h2>Pour le développeur</h2><p>Guide : <a href="fr/guide-un-fichier-instructions.html">Un seul fichier d’instructions pour Claude Code, Codex et Gemini CLI</a></p></section>
+<h2>En bref</h2>
+<h3>Claude Opus 5.6</h3>
+<ul class="news">
+<li><a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>artificialanalysis.ai</bdi></span><span class="t">Claude Opus 5.6 prend la première place de l&#x27;index d&#x27;intelligence d&#x27;Artificial Analysis.</span></a></li>
+<li><a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Simon Willison</bdi></span><span class="t">Selon Sholto Douglas, d&#x27;Anthropic, Opus 5.6 est brillant mais trop prudent face à ses propres règles, ce qui freine la productivité interne.</span></a></li>
+<li><a href="https://www.youtube.com/shorts/ImwWIVOLttw" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Matthew Berman</bdi></span><span class="t">Matthew Berman montre Claude créer un jeu multijoueur en trois contre trois avec seulement trois prompts.</span></a></li>
+</ul>
+<h3>Outils de code</h3>
+<ul class="news">
+<li><a href="https://latent.space/p/greptile/" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Latent Space</bdi></span><span class="t">Le patron de Greptile affirme que certains clients laissent déjà leur bot IA fusionner des pull requests sans relecture humaine.</span></a></li>
+<li><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Simon Willison</bdi></span><span class="t">Simon Willison a utilisé Claude Code pour construire et publier un nouveau plugin Datasette nommé datasette-sparklines.</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=vndWIXZtD1A" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Theo (t3.gg)</bdi></span><span class="t">Anthropic a temporairement doublé les limites d&#x27;usage de Claude Code pendant les fêtes pour utiliser ses GPU inactifs.</span></a></li>
+</ul>
+<h3>Règles et données</h3>
+<ul class="news">
+<li><a href="https://github.com/openai/codex/issues/70477" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>github.com</bdi></span><span class="t">L&#x27;outil Codex d&#x27;OpenAI refuse désormais de composer de la musique originale via MIDI, notation ou code.</span></a></li>
+<li><a href="https://api-docs.deepseek.com/updates/#search-api-now-supports-image-search" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>DeepSeek changelog</bdi></span><span class="t">L&#x27;API de recherche de DeepSeek prend désormais en charge la recherche d&#x27;images, facturée comme la recherche textuelle.</span></a></li>
+<li><a href="https://news.ycombinator.com/item?id=51050528" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>news.ycombinator.com</bdi></span><span class="t">Une discussion sur Hacker News demande si Anthropic utilise des conversations Claude désactivées pour entraîner ses environnements de renforcement.</span></a></li>
+</ul>
+<h3>Usages concrets</h3>
+<ul class="news">
+<li><a href="https://www.youtube.com/shorts/aX4Ci62hHLI" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Matthew Berman</bdi></span><span class="t">Matthew Berman estime que l&#x27;IA locale ne vaut pas encore le coup face à un abonnement ChatGPT ou Claude.</span></a></li>
+<li><a href="https://www.youtube.com/shorts/0rGFaMgK-5w" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Matthew Berman</bdi></span><span class="t">Matthew Berman note que l&#x27;IA automatise déjà le montage vidéo mécanique, mais que les choix créatifs restent humains.</span></a></li>
+</ul>
+<h2>Idées pour toi</h2>
+<ul class="ideas"><li>Teste un agent de revue de code façon Greptile sur ton propre projet, mais garde une relecture humaine avant de fusionner.</li><li>Profite des limites doublées de Claude Code pendant les fêtes pour avancer sur un petit plugin personnel.</li><li>Mets Claude Opus 5.6 à l&#x27;épreuve sur une vraie tâche de code pour voir s&#x27;il est trop prudent avec ses propres garde-fous.</li></ul>
+<details><summary>Lire le texte du flash</summary><p>Bonjour, voici ton flash IA du samedi 26 décembre 2026.</p><p>D&#x27;abord, Claude Opus 5.6 fait l&#x27;actualité. Selon Artificial Analysis, ce modèle d&#x27;Anthropic prend la première place de son index d&#x27;intelligence. Mais selon Sholto Douglas, d&#x27;Anthropic, cité par Simon Willison, Opus 5.6 est brillant tout en étant trop prudent face à ses propres règles, ce qui freine la productivité en interne. Autre démonstration : Matthew Berman a vu Claude créer un jeu multijoueur en trois contre trois en seulement trois prompts, un résultat impressionnant pour si peu d&#x27;efforts.</p><p>Ensuite, côté outils de code. Le patron de Greptile, Daksh Gupta, raconte sur Latent Space que certains de ses clients laissent déjà leur bot IA fusionner des pull requests sans relecture humaine. Simon Willison, lui, a utilisé Claude Code pour construire et publier un nouveau plugin Datasette nommé datasette-sparklines. Et Theo, de t3.gg, rappelle qu&#x27;Anthropic a temporairement doublé les limites d&#x27;usage de Claude Code pendant les fêtes, histoire de rentabiliser ses GPU inactifs.</p><p>Côté règles et données, OpenAI a modifié Codex : l&#x27;outil refuse désormais de composer de la musique originale, que ce soit en MIDI, en notation ou en code, une nouvelle largement commentée sur Hacker News. DeepSeek, de son côté, a mis à jour son API de recherche : elle prend maintenant en charge la recherche d&#x27;images, facturée au même tarif que la recherche textuelle. Et sur Hacker News, une discussion animée se demande si Anthropic utilise les conversations désactivées de Claude pour construire ses environnements d&#x27;entraînement par renforcement.</p><p>Enfin, du côté des usages concrets, Matthew Berman estime que l&#x27;IA locale ne vaut pas encore le coup comparée à un abonnement ChatGPT ou Claude, même s&#x27;il reconnaît l&#x27;intérêt de garder le contrôle de ses données. Il note aussi que l&#x27;IA a déjà automatisé le montage vidéo mécanique, mais que les choix créatifs restent l&#x27;affaire des monteurs humains.</p><p>Trois idées pour toi aujourd&#x27;hui. Une, teste un agent de revue de code façon Greptile sur ton propre projet, mais garde une relecture humaine avant de fusionner. Deux, profite des limites doublées de Claude Code pour avancer sur un petit plugin personnel. Trois, mets Claude Opus 5.6 à l&#x27;épreuve sur une vraie tâche de code pour voir s&#x27;il est trop prudent avec ses propres garde-fous.</p><p>Tous les liens sont sur cette page. Bonne journée !</p></details>
+<p class="foot">Résumé écrit à partir de 11 sources publiques. Voix de synthèse.</p>
+<p class="foot state">Dernière collecte réussie : 26 déc. à 09:00. <a href="annonces.html">Annonces officielles</a></p>
+</div>
+<div class="edition" data-lang="en" lang="en" dir="ltr" hidden>
+<section class="dev"><h2>For developers</h2><p>Guide : <a href="en/guide-un-fichier-instructions.html">One instructions file for Claude Code, Codex and Gemini CLI</a></p></section>
+<h2>In short</h2>
+<h3>Claude Opus 5.6</h3>
+<ul class="news">
+<li><a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>artificialanalysis.ai</bdi></span><span class="t">Claude Opus 5.6 takes the top spot on Artificial Analysis&#x27;s Intelligence Index.</span></a></li>
+<li><a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Simon Willison</bdi></span><span class="t">Anthropic&#x27;s Sholto Douglas says Opus 5.6 is brilliant but too paranoid about its own rules, slowing internal productivity.</span></a></li>
+<li><a href="https://www.youtube.com/shorts/ImwWIVOLttw" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Matthew Berman</bdi></span><span class="t">Matthew Berman shows Claude building a 3v3 multiplayer game using just three prompts.</span></a></li>
+</ul>
+<h3>Coding Agents</h3>
+<ul class="news">
+<li><a href="https://latent.space/p/greptile/" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Latent Space</bdi></span><span class="t">Greptile&#x27;s CEO says some customers already let their bot merge pull requests without human review.</span></a></li>
+<li><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Simon Willison</bdi></span><span class="t">Simon Willison used Claude Code to build and release a new Datasette plugin called datasette-sparklines.</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=vndWIXZtD1A" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Theo (t3.gg)</bdi></span><span class="t">Anthropic temporarily doubled Claude Code usage limits over the holidays to use idle GPU capacity.</span></a></li>
+</ul>
+<h3>Rules and Data</h3>
+<ul class="news">
+<li><a href="https://github.com/openai/codex/issues/70477" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>github.com</bdi></span><span class="t">OpenAI&#x27;s Codex now refuses to compose original music via MIDI, notation, or code.</span></a></li>
+<li><a href="https://api-docs.deepseek.com/updates/#search-api-now-supports-image-search" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>DeepSeek changelog</bdi></span><span class="t">DeepSeek&#x27;s Search API now supports image search, billed at the same rate as text search.</span></a></li>
+<li><a href="https://news.ycombinator.com/item?id=51050528" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>news.ycombinator.com</bdi></span><span class="t">A Hacker News thread asks whether Anthropic uses opted-out Claude conversations to build RL training environments.</span></a></li>
+</ul>
+<h3>Practical AI Use</h3>
+<ul class="news">
+<li><a href="https://www.youtube.com/shorts/aX4Ci62hHLI" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Matthew Berman</bdi></span><span class="t">Matthew Berman argues local AI isn&#x27;t yet worth it compared to a ChatGPT or Claude subscription.</span></a></li>
+<li><a href="https://www.youtube.com/shorts/0rGFaMgK-5w" target="_blank" rel="noopener noreferrer"><span class="src"><bdi>Matthew Berman</bdi></span><span class="t">Matthew Berman notes AI has automated mechanical video editing, but creative storytelling decisions remain human.</span></a></li>
+</ul>
+<h2>Ideas for you</h2>
+<ul class="ideas"><li>Try a Greptile-style code review bot on your own repo, but keep a human check before merging.</li><li>Use the doubled Claude Code limits over the holidays to ship a small personal plugin.</li><li>Test Claude Opus 5.6 on a real coding task to see if it&#x27;s too cautious with its own rules.</li></ul>
+<details><summary>Read the full script</summary><p>Good morning, here is your AI flash for Saturday, December 26, 2026.</p><p>First, Claude Opus 5.6 is in the news. According to Artificial Analysis, this Anthropic model takes the top spot on its Intelligence Index. But according to Sholto Douglas at Anthropic, quoted by Simon Willison, Opus 5.6 is brilliant yet too paranoid about its own rules, which is slowing down internal productivity. Another demo: Matthew Berman watched Claude build a 3v3 multiplayer game in just three prompts, an impressive result for so little effort.</p><p>Next, on coding tools. Greptile&#x27;s CEO, Daksh Gupta, told Latent Space that some of his customers already let their AI bot merge pull requests without human review. Simon Willison used Claude Code to build and release a new Datasette plugin called datasette-sparklines. And Theo from t3.gg points out that Anthropic temporarily doubled Claude Code usage limits over the holidays to make use of idle GPUs.</p><p>On rules and data, OpenAI changed Codex: the tool now refuses to compose original music, whether in MIDI, notation, or code, a move widely discussed on Hacker News. DeepSeek, meanwhile, updated its Search API to support image search, billed at the same rate as text search. And on Hacker News, a lively discussion asks whether Anthropic uses opted-out Claude conversations to build its reinforcement learning training environments.</p><p>Finally, on practical use, Matthew Berman argues local AI still isn&#x27;t worth it compared to a ChatGPT or Claude subscription, even though he values keeping control over your data. He also notes that AI has already automated the mechanical side of video editing, but creative storytelling decisions still belong to human editors.</p><p>Three ideas for you today. One, try a Greptile-style code review agent on your own project, but keep a human review before merging. Two, take advantage of the doubled Claude Code limits to make progress on a small personal plugin. Three, put Claude Opus 5.6 to the test on a real coding task to see if it&#x27;s too cautious with its own guardrails.</p><p>All the links are on this page. Have a great day!</p></details>
+<p class="foot">Written from 11 public sources. Synthetic voice.</p>
+<p class="foot state">Last successful collection: Dec 26 at 09:00. <a href="annonces.html">Official announcements</a></p>
+</div>
+</div>
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const audio=$('.main-audio'),na=$('.note-audio'),dial=$('.dial'),play=$('.play'),seek=$('.seek'),time=$('.time'),speed=$('.speed'),status=$('.status');
+const listen=$('.listen'),legend=$('.stations legend'),langs=$$('.langs [data-set]');
+const radios=$$('input[name=station]'),notes=$$('.note,.cmds'),nbtns=$$('.note-play'),wide=matchMedia('(min-width:80rem)');
+const cards=$$('.cmds');let range=30,all=false;
+const sift=()=>cards.forEach(c=>{let n=0;
+  c.querySelectorAll('li[data-age]').forEach(li=>{const ok=+li.dataset.age<range;li.hidden=!ok||(!all&&n>=5);if(ok)n++;});
+  c.querySelectorAll('[data-r]').forEach(e=>{e.hidden=+e.dataset.r!==range;});
+  c.querySelectorAll('[data-range]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.range===range)));
+  c.querySelectorAll('.all').forEach(b=>{b.textContent=all?b.dataset.less:b.dataset.more;b.setAttribute('aria-expanded',String(all));});
+  c.querySelector('.range').hidden=false;});
+cards.forEach(c=>c.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.range){range=+b.dataset.range;all=false;}else{all=!all;}sift();}));
+sift();
+const rates=[1,1.25,1.5];let rate=0,ui=langs[0],nb=null;
+const get=k=>{try{return localStorage.getItem(k);}catch(e){return null;}};
+const put=(k,v)=>{try{if(v)localStorage.setItem(k,v);else localStorage.removeItem(k);}catch(e){}};
+const station=code=>radios.find(r=>r.value===code);
+const fmt=s=>Number.isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
+const nstate=()=>nbtns.forEach(b=>{const on=b===nb&&!na.paused;b.classList.toggle('on',on);
+  b.querySelector('.lbl').textContent=on?b.dataset.pause:b.dataset.play;
+  b.querySelector('.nt').textContent=b===nb&&na.currentTime>0?fmt(na.currentTime)+' / '+fmt(na.duration):'';});
+const fit=keep=>notes.forEach(d=>{if(!d.hidden)d.open=wide.matches||keep;});
+const paint=()=>{const d=audio.duration;time.textContent=fmt(audio.currentTime)+' / '+fmt(d);
+  seek.value=Number.isFinite(d)&&d>0?Math.round(audio.currentTime/d*1000):0;};
+const label=()=>{speed.textContent=String(rates[rate]).replace('.',ui.dataset.set==='fr'?',':'.')+'×';};
+const state=on=>{play.classList.toggle('on',on);play.setAttribute('aria-label',on?ui.dataset.pause:ui.dataset.play);};
+function voice(r,resume){
+  r.checked=true;dial.style.setProperty('--i',radios.indexOf(r));
+  audio.pause();const src=r.dataset.audio;
+  if(src){audio.src=src;}else{audio.removeAttribute('src');}
+  audio.load();audio.playbackRate=rates[rate];
+  play.disabled=seek.disabled=!src;status.textContent=src?'':ui.dataset.missing;
+  state(false);paint();
+  if(resume&&src)audio.play().catch(()=>{});
+}
+function lang(b,r,resume){
+  const keep=notes.some(d=>!d.hidden&&d.open),code=b.dataset.set;ui=b;
+  langs.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  document.documentElement.lang=code;document.documentElement.dir=b.dataset.dir;document.title=b.dataset.title;
+  $$('[data-lang]').forEach(el=>{el.hidden=el.dataset.lang!==code;});
+  listen.textContent=legend.textContent=b.dataset.listen;
+  seek.setAttribute('aria-label',b.dataset.seek);speed.setAttribute('aria-label',b.dataset.speed);
+  fit(keep);na.pause();label();voice(r||station(code)||radios[0],resume);
+  put('flash-lang',code);
+}
+langs.forEach(b=>b.addEventListener('click',()=>{put('flash-voice','');lang(b,null,!audio.paused);}));
+radios.forEach(r=>r.addEventListener('change',()=>{voice(r,!audio.paused);put('flash-voice',r.value===ui.dataset.set?'':r.value);}));
+play.addEventListener('click',()=>{if(audio.paused)audio.play().catch(()=>{});else audio.pause();});
+audio.addEventListener('play',()=>{na.pause();state(true);});
+nbtns.forEach(b=>b.addEventListener('click',()=>{
+  if(nb!==b){na.pause();nb=b;na.src=b.dataset.audio;}
+  if(na.paused)na.play().catch(()=>{});else na.pause();}));
+na.addEventListener('play',()=>{audio.pause();nstate();});
+['pause','timeupdate'].forEach(ev=>na.addEventListener(ev,nstate));
+na.addEventListener('ended',()=>{na.currentTime=0;nstate();});
+na.addEventListener('error',()=>{if(nb&&na.getAttribute('src')){nb.disabled=true;nstate();}});
+notes.forEach(d=>d.querySelector('summary').addEventListener('click',e=>{if(wide.matches)e.preventDefault();}));
+wide.addEventListener('change',()=>fit(false));
+audio.addEventListener('pause',()=>state(false));
+audio.addEventListener('timeupdate',paint);
+audio.addEventListener('loadedmetadata',paint);
+audio.addEventListener('error',()=>{if(audio.getAttribute('src')){status.textContent=ui.dataset.missing;play.disabled=seek.disabled=true;}});
+seek.addEventListener('input',()=>{const d=audio.duration;if(Number.isFinite(d))audio.currentTime=seek.value/1000*d;});
+speed.addEventListener('click',()=>{rate=(rate+1)%rates.length;audio.playbackRate=rates[rate];label();});
+const saved=get('flash-lang');
+lang(langs.find(b=>b.dataset.set===saved)||langs[0],station(get('flash-voice')),false);
+})();
+</script><script>(()=>{if(location.protocol!=='https:')return;const e='https://dzsi.goatcounter.com/count',s=document.createElement('script');window.goatcounter={endpoint:e};s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter=e;document.head.appendChild(s);const a=document.querySelector('.main-audio'),done=new Set();if(a)a.addEventListener('play',()=>{const r=document.querySelector('input[name=station]:checked'),g=window.goatcounter,p=r&&'ecoute-'+r.value;if(p&&!done.has(p)&&g&&g.count){done.add(p);g.count({path:p,title:p,event:true});}});})();</script>
+</body>
+</html>

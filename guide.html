@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل البداية في 5 دقائق</title>
+<meta name="description" content="ثلاث أدوات برمجة بالذكاء الاصطناعي تعمل في الطرفية، والطريقة نفسها في الثلاث.">
+<link rel="canonical" href="https://www.dzsi.si/guide.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="نبض الذكاء الاصطناعي">
+<meta property="og:title" content="دليل البداية في 5 دقائق">
+<meta property="og:description" content="ثلاث أدوات برمجة بالذكاء الاصطناعي تعمل في الطرفية، والطريقة نفسها في الثلاث.">
+<meta property="og:url" content="https://www.dzsi.si/guide.html">
+<meta property="og:locale" content="ar_DZ">
+<meta property="og:image" content="https://www.dzsi.si/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:"Plex Arabic";src:url("fonts/IBMPlexSansArabic-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("fonts/IBMPlexSansArabic-SemiBold.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("fonts/IBMPlexSansArabic-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{--sky:#E4ECF2;--ink:#1A2433;--dial:#203650;--lamp:#F2A93B;--link:#2652BE;--muted:#566479;--glass:#C7D5E2;
+--display:"Bahnschrift","DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;
+--text:"Sitka Text","Iowan Old Style",Charter,Georgia,serif;
+--arabic:"Plex Arabic","IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--sky);color:var(--ink)}
+body{margin:0;font:1.125rem/1.65 var(--text);font-variant-numeric:lining-nums;-webkit-text-size-adjust:100%}
+[dir=rtl]:not(html){font-family:var(--arabic);font-size:1.1rem;line-height:1.9}
+a{color:var(--link);text-underline-offset:.18em}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.langs{display:flex;gap:.4rem;justify-content:flex-end;margin-bottom:1rem}
+.langs button{font:500 .95rem var(--display);background:none;border:1.5px solid var(--ink);color:var(--ink);
+border-radius:2rem;padding:.2rem .8rem;cursor:pointer}
+.langs button:lang(ar){font-family:var(--arabic)}
+.langs button[aria-pressed=true]{background:var(--ink);color:#fff}
+
+.guide{max-width:44rem;margin:0 auto;padding:clamp(1.25rem,4vw,2.5rem) 1.25rem 4rem}
+.back{margin:0 0 .5rem;font:500 .95rem var(--display)}
+.guide h1{font:600 clamp(1.9rem,6.5vw,3rem)/1.1 var(--display);font-stretch:87.5%;margin:0}
+.lead{margin:.8rem 0 0;color:var(--muted)}
+.steps{margin:1.2rem 0 1.5rem;padding-inline-start:1.4rem}
+.steps li+li{margin-top:.35rem}
+.task{border-top:1px solid rgba(26,36,51,.15);padding:1rem 0 .4rem}
+.task h2{font:600 1.2rem/1.3 var(--display);margin:0}
+.task p{margin:.25rem 0 .6rem;font-size:1rem}
+.task dl{margin:0;display:grid;gap:.35rem}
+.task dl>div{display:grid;grid-template-columns:7.5rem 1fr;gap:.75rem;align-items:baseline}
+.task dt{font:500 .85rem var(--display);color:var(--muted)}
+.task dd{margin:0;display:flex;flex-wrap:wrap;gap:.35rem;align-items:baseline}
+.task dd.na{color:var(--muted);font-size:.9rem}
+.guide code{font:600 .9rem Consolas,"Cascadia Mono",monospace;background:#fff;border:1px solid rgba(26,36,51,.18);
+padding:.05em .4em;border-radius:4px;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.out{font:500 .85rem var(--display);color:var(--muted)}
+.src{margin-top:1.5rem;font:400 .9rem var(--display);color:var(--muted)}
+[dir=rtl] :is(.guide h1,.task h2,.task dt,.back,.out,.src){font-family:var(--arabic);font-stretch:normal;letter-spacing:0}
+[dir=rtl] .guide h1{font-weight:700;line-height:1.35}
+@media (max-width:30rem){.task dl>div{grid-template-columns:6.2rem 1fr;gap:.5rem}}
+</style>
+</head>
+<body>
+<div class="guide">
+<div class="langs" role="group" aria-label="Langue / اللغة / Language" dir="ltr"><button type="button" data-set="ar" lang="ar" data-title="دليل البداية في 5 دقائق" data-dir="rtl" aria-pressed="true">العربية</button><button type="button" data-set="fr" lang="fr" data-title="Guide de démarrage en 5 minutes" data-dir="ltr" aria-pressed="false">Français</button><button type="button" data-set="en" lang="en" data-title="5-minute starter guide" data-dir="ltr" aria-pressed="false">English</button></div>
+<article data-lang="ar" lang="ar" dir="rtl">
+<p class="back"><a href="./">الرجوع إلى الصفحة الرئيسية</a></p>
+<h1>دليل البداية في 5 دقائق</h1>
+<p class="lead">ثلاث أدوات برمجة بالذكاء الاصطناعي تعمل في الطرفية، والطريقة نفسها في الثلاث.</p>
+<ol class="steps"><li>ثبّت الأداة باتباع توثيقها الرسمي (الروابط في الأسفل).</li><li>افتح الطرفية داخل مجلد مشروعك وشغّل الأداة.</li><li>صِف ما تريده بجمل بسيطة، وراجع كل تعديل قبل قبوله.</li></ol>
+<section class="task"><h2>ابدأ</h2><p>شغّل الأداة داخل مجلد المشروع، ثم اطلب المساعدة لرؤية كل الأوامر.</p><dl><div><dt>Claude Code</dt><dd><code>claude</code> <code>/help</code></dd></div><div><dt>Codex CLI</dt><dd><code>codex</code></dd></div><div><dt>Gemini CLI</dt><dd><code>gemini</code> <code>/help</code></dd></div></dl></section>
+<section class="task"><h2>أعطِ تعليمات دائمة</h2><p>أنشئ ملف تعليمات تقرؤه الأداة في كل جلسة: أعراف المشروع وأوامر الاختبار وما يجب تجنبه.</p><dl><div><dt>Claude Code</dt><dd><code>/init</code> <span class="out"><bdi>CLAUDE.md</bdi></span></dd></div><div><dt>Codex CLI</dt><dd><code>/init</code> <span class="out"><bdi>AGENTS.md</bdi></span></dd></div><div><dt>Gemini CLI</dt><dd><code>/init</code> <span class="out"><bdi>GEMINI.md</bdi></span></dd></div></dl></section>
+<section class="task"><h2>أرِها ملفًا</h2><p>اكتب @ ثم بداية اسم الملف، فيُضاف الملف إلى طلبك.</p><dl><div><dt>Claude Code</dt><dd><code>@src/app.py</code></dd></div><div><dt>Codex CLI</dt><dd><code>@src/app.py</code></dd></div><div><dt>Gemini CLI</dt><dd><code>@src/app.py</code></dd></div></dl></section>
+<section class="task"><h2>شغّل أمرًا في الطرفية</h2><p>ابدأ السطر بعلامة ! فيُنفَّذ الأمر دون مغادرة الأداة.</p><dl><div><dt>Claude Code</dt><dd><code>!git status</code></dd></div><div><dt>Codex CLI</dt><dd><code>!git status</code></dd></div><div><dt>Gemini CLI</dt><dd><code>!git status</code></dd></div></dl></section>
+<section class="task"><h2>اختر النموذج</h2><p>انتقل إلى نموذج أقوى للمهام الصعبة، أو إلى نموذج أسرع للمهام الصغيرة.</p><dl><div><dt>Claude Code</dt><dd><code>/model</code></dd></div><div><dt>Codex CLI</dt><dd><code>/model</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/model</code></dd></div></dl></section>
+<section class="task"><h2>اضبط الصلاحيات</h2><p>حدّد ما يمكن للأداة فعله دون أن تسألك، مثل تعديل الملفات أو تشغيل الأوامر.</p><dl><div><dt>Claude Code</dt><dd><code>Shift+Tab</code> <code>/permissions</code></dd></div><div><dt>Codex CLI</dt><dd><code>/permissions</code></dd></div><div><dt>Gemini CLI</dt><dd><code>Shift+Tab</code></dd></div></dl></section>
+<section class="task"><h2>خطّط قبل التعديل</h2><p>تقترح الأداة خطة أولًا، فتراجعها قبل أي تغيير.</p><dl><div><dt>Claude Code</dt><dd><code>/plan</code></dd></div><div><dt>Codex CLI</dt><dd><code>/plan</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/plan</code></dd></div></dl></section>
+<section class="task"><h2>راجع شيفرتك</h2><p>اطلب مراجعة تعديلاتك لاكتشاف الأخطاء قبل التسليم.</p><dl><div><dt>Claude Code</dt><dd><code>/code-review</code></dd></div><div><dt>Codex CLI</dt><dd><code>/review</code></dd></div><div><dt>Gemini CLI</dt><dd class="na">— غير متوفر</dd></div></dl></section>
+<section class="task"><h2>خفّف المحادثة</h2><p>لخّص المحادثة لتوفير المساحة، أو ابدأ محادثة جديدة لمهمة جديدة.</p><dl><div><dt>Claude Code</dt><dd><code>/compact</code> <code>/clear</code></dd></div><div><dt>Codex CLI</dt><dd><code>/compact</code> <code>/new</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/compress</code> <code>/clear</code></dd></div></dl></section>
+<section class="task"><h2>تراجع</h2><p>ألغِ آخر الخطوات، ومعها تعديلات الملفات عند الحاجة.</p><dl><div><dt>Claude Code</dt><dd><code>Esc Esc</code> <code>/rewind</code></dd></div><div><dt>Codex CLI</dt><dd><code>Esc Esc</code> <span class="out"><bdi>لتعديل رسالتك السابقة</bdi></span></dd></div><div><dt>Gemini CLI</dt><dd><code>Esc Esc</code> <code>/rewind</code></dd></div></dl></section>
+<section class="task"><h2>أكمل لاحقًا</h2><p>استرجع محادثة سابقة وتابع من حيث توقفت.</p><dl><div><dt>Claude Code</dt><dd><code>/resume</code></dd></div><div><dt>Codex CLI</dt><dd><code>/resume</code> <code>codex resume</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/resume</code></dd></div></dl></section>
+<section class="task"><h2>راقب استهلاكك</h2><p>اطّلع على استهلاك الجلسة، وعلى حدود حسابك حسب الأداة.</p><dl><div><dt>Claude Code</dt><dd><code>/usage</code></dd></div><div><dt>Codex CLI</dt><dd><code>/status</code> <code>/usage</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/stats</code></dd></div></dl></section>
+<section class="task"><h2>أوقف واخرج</h2><p>أوقف ردًّا جاريًا أو أغلق الأداة.</p><dl><div><dt>Claude Code</dt><dd><code>Esc</code> <code>/exit</code></dd></div><div><dt>Codex CLI</dt><dd><code>Ctrl+C</code> <code>/exit</code></dd></div><div><dt>Gemini CLI</dt><dd><code>Ctrl+C</code> <code>/quit</code></dd></div></dl></section>
+<p class="src">الأوامر التي تضاف كل يوم تظهر في «أوامر جديدة» على الصفحة الرئيسية.</p>
+<p class="src">تم التحقق في 22 ديسمبر 2026 من التوثيق الرسمي: <a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener noreferrer"><bdi>Claude Code</bdi></a>, <a href="https://developers.openai.com/codex/cli/slash-commands" target="_blank" rel="noopener noreferrer"><bdi>Codex CLI</bdi></a>, <a href="https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/commands.md" target="_blank" rel="noopener noreferrer"><bdi>Gemini CLI</bdi></a>.</p>
+</article>
+<article data-lang="fr" lang="fr" dir="ltr" hidden>
+<p class="back"><a href="./">Retour à la page</a></p>
+<h1>Guide de démarrage en 5 minutes</h1>
+<p class="lead">Trois outils de code IA qui s&#x27;utilisent dans le terminal, avec les mêmes gestes.</p>
+<ol class="steps"><li>Installe l&#x27;outil en suivant sa documentation officielle (liens en bas).</li><li>Dans un terminal, place-toi dans le dossier de ton projet et lance l&#x27;outil.</li><li>Décris ce que tu veux en phrases simples, et relis chaque modification avant de l&#x27;accepter.</li></ol>
+<section class="task"><h2>Démarrer</h2><p>Lance l&#x27;outil dans le dossier du projet, puis affiche l&#x27;aide pour voir toutes les commandes.</p><dl><div><dt>Claude Code</dt><dd><code>claude</code> <code>/help</code></dd></div><div><dt>Codex CLI</dt><dd><code>codex</code></dd></div><div><dt>Gemini CLI</dt><dd><code>gemini</code> <code>/help</code></dd></div></dl></section>
+<section class="task"><h2>Donner des consignes durables</h2><p>Crée un fichier d&#x27;instructions relu à chaque session : conventions, commandes de test, choses à éviter.</p><dl><div><dt>Claude Code</dt><dd><code>/init</code> <span class="out"><bdi>CLAUDE.md</bdi></span></dd></div><div><dt>Codex CLI</dt><dd><code>/init</code> <span class="out"><bdi>AGENTS.md</bdi></span></dd></div><div><dt>Gemini CLI</dt><dd><code>/init</code> <span class="out"><bdi>GEMINI.md</bdi></span></dd></div></dl></section>
+<section class="task"><h2>Montrer un fichier</h2><p>Tape @ puis le début du nom : le fichier est ajouté à ta demande.</p><dl><div><dt>Claude Code</dt><dd><code>@src/app.py</code></dd></div><div><dt>Codex CLI</dt><dd><code>@src/app.py</code></dd></div><div><dt>Gemini CLI</dt><dd><code>@src/app.py</code></dd></div></dl></section>
+<section class="task"><h2>Lancer une commande du terminal</h2><p>Commence la ligne par ! : la commande s&#x27;exécute sans quitter l&#x27;outil.</p><dl><div><dt>Claude Code</dt><dd><code>!git status</code></dd></div><div><dt>Codex CLI</dt><dd><code>!git status</code></dd></div><div><dt>Gemini CLI</dt><dd><code>!git status</code></dd></div></dl></section>
+<section class="task"><h2>Choisir le modèle</h2><p>Passe à un modèle plus puissant pour une tâche difficile, ou plus rapide pour une petite.</p><dl><div><dt>Claude Code</dt><dd><code>/model</code></dd></div><div><dt>Codex CLI</dt><dd><code>/model</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/model</code></dd></div></dl></section>
+<section class="task"><h2>Régler les autorisations</h2><p>Décide ce que l&#x27;outil peut faire sans te demander : modifier des fichiers, lancer des commandes.</p><dl><div><dt>Claude Code</dt><dd><code>Shift+Tab</code> <code>/permissions</code></dd></div><div><dt>Codex CLI</dt><dd><code>/permissions</code></dd></div><div><dt>Gemini CLI</dt><dd><code>Shift+Tab</code></dd></div></dl></section>
+<section class="task"><h2>Planifier avant de modifier</h2><p>L&#x27;outil propose d&#x27;abord un plan ; tu le relis avant tout changement.</p><dl><div><dt>Claude Code</dt><dd><code>/plan</code></dd></div><div><dt>Codex CLI</dt><dd><code>/plan</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/plan</code></dd></div></dl></section>
+<section class="task"><h2>Faire relire ton code</h2><p>Demande une relecture de tes modifications pour repérer les bugs avant de livrer.</p><dl><div><dt>Claude Code</dt><dd><code>/code-review</code></dd></div><div><dt>Codex CLI</dt><dd><code>/review</code></dd></div><div><dt>Gemini CLI</dt><dd class="na">— non disponible</dd></div></dl></section>
+<section class="task"><h2>Alléger la conversation</h2><p>Résume l&#x27;échange pour libérer de la place, ou repars de zéro pour une nouvelle tâche.</p><dl><div><dt>Claude Code</dt><dd><code>/compact</code> <code>/clear</code></dd></div><div><dt>Codex CLI</dt><dd><code>/compact</code> <code>/new</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/compress</code> <code>/clear</code></dd></div></dl></section>
+<section class="task"><h2>Revenir en arrière</h2><p>Annule les derniers échanges et, si besoin, les modifications de fichiers.</p><dl><div><dt>Claude Code</dt><dd><code>Esc Esc</code> <code>/rewind</code></dd></div><div><dt>Codex CLI</dt><dd><code>Esc Esc</code> <span class="out"><bdi>modifie ton message précédent</bdi></span></dd></div><div><dt>Gemini CLI</dt><dd><code>Esc Esc</code> <code>/rewind</code></dd></div></dl></section>
+<section class="task"><h2>Reprendre plus tard</h2><p>Retrouve une conversation précédente et continue là où tu t&#x27;étais arrêté.</p><dl><div><dt>Claude Code</dt><dd><code>/resume</code></dd></div><div><dt>Codex CLI</dt><dd><code>/resume</code> <code>codex resume</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/resume</code></dd></div></dl></section>
+<section class="task"><h2>Suivre ta consommation</h2><p>Vérifie ce que la session a consommé et, selon l&#x27;outil, les limites de ton compte.</p><dl><div><dt>Claude Code</dt><dd><code>/usage</code></dd></div><div><dt>Codex CLI</dt><dd><code>/status</code> <code>/usage</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/stats</code></dd></div></dl></section>
+<section class="task"><h2>Interrompre et quitter</h2><p>Arrête une réponse en cours ou ferme l&#x27;outil.</p><dl><div><dt>Claude Code</dt><dd><code>Esc</code> <code>/exit</code></dd></div><div><dt>Codex CLI</dt><dd><code>Ctrl+C</code> <code>/exit</code></dd></div><div><dt>Gemini CLI</dt><dd><code>Ctrl+C</code> <code>/quit</code></dd></div></dl></section>
+<p class="src">Les commandes ajoutées chaque jour sont dans « Nouvelles commandes », sur la page principale.</p>
+<p class="src">Vérifié le 22 déc. 2026 dans la documentation officielle : <a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener noreferrer"><bdi>Claude Code</bdi></a>, <a href="https://developers.openai.com/codex/cli/slash-commands" target="_blank" rel="noopener noreferrer"><bdi>Codex CLI</bdi></a>, <a href="https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/commands.md" target="_blank" rel="noopener noreferrer"><bdi>Gemini CLI</bdi></a>.</p>
+</article>
+<article data-lang="en" lang="en" dir="ltr" hidden>
+<p class="back"><a href="./">Back to the page</a></p>
+<h1>5-minute starter guide</h1>
+<p class="lead">Three AI coding tools that run in the terminal, with the same moves in all three.</p>
+<ol class="steps"><li>Install the tool by following its official documentation (links below).</li><li>In a terminal, go to your project folder and launch the tool.</li><li>Describe what you want in plain words, and review each change before accepting it.</li></ol>
+<section class="task"><h2>Start</h2><p>Launch the tool in your project folder, then open the help to see every command.</p><dl><div><dt>Claude Code</dt><dd><code>claude</code> <code>/help</code></dd></div><div><dt>Codex CLI</dt><dd><code>codex</code></dd></div><div><dt>Gemini CLI</dt><dd><code>gemini</code> <code>/help</code></dd></div></dl></section>
+<section class="task"><h2>Give lasting instructions</h2><p>Create an instructions file the tool rereads every session: conventions, test commands, things to avoid.</p><dl><div><dt>Claude Code</dt><dd><code>/init</code> <span class="out"><bdi>CLAUDE.md</bdi></span></dd></div><div><dt>Codex CLI</dt><dd><code>/init</code> <span class="out"><bdi>AGENTS.md</bdi></span></dd></div><div><dt>Gemini CLI</dt><dd><code>/init</code> <span class="out"><bdi>GEMINI.md</bdi></span></dd></div></dl></section>
+<section class="task"><h2>Point to a file</h2><p>Type @ and the start of the file name: the file is added to your request.</p><dl><div><dt>Claude Code</dt><dd><code>@src/app.py</code></dd></div><div><dt>Codex CLI</dt><dd><code>@src/app.py</code></dd></div><div><dt>Gemini CLI</dt><dd><code>@src/app.py</code></dd></div></dl></section>
+<section class="task"><h2>Run a terminal command</h2><p>Start the line with ! and the command runs without leaving the tool.</p><dl><div><dt>Claude Code</dt><dd><code>!git status</code></dd></div><div><dt>Codex CLI</dt><dd><code>!git status</code></dd></div><div><dt>Gemini CLI</dt><dd><code>!git status</code></dd></div></dl></section>
+<section class="task"><h2>Pick the model</h2><p>Switch to a stronger model for hard tasks, or a faster one for small ones.</p><dl><div><dt>Claude Code</dt><dd><code>/model</code></dd></div><div><dt>Codex CLI</dt><dd><code>/model</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/model</code></dd></div></dl></section>
+<section class="task"><h2>Set permissions</h2><p>Decide what the tool may do without asking you, such as editing files or running commands.</p><dl><div><dt>Claude Code</dt><dd><code>Shift+Tab</code> <code>/permissions</code></dd></div><div><dt>Codex CLI</dt><dd><code>/permissions</code></dd></div><div><dt>Gemini CLI</dt><dd><code>Shift+Tab</code></dd></div></dl></section>
+<section class="task"><h2>Plan before changing</h2><p>The tool proposes a plan first; you review it before any change.</p><dl><div><dt>Claude Code</dt><dd><code>/plan</code></dd></div><div><dt>Codex CLI</dt><dd><code>/plan</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/plan</code></dd></div></dl></section>
+<section class="task"><h2>Get your code reviewed</h2><p>Ask for a review of your changes to catch bugs before you ship.</p><dl><div><dt>Claude Code</dt><dd><code>/code-review</code></dd></div><div><dt>Codex CLI</dt><dd><code>/review</code></dd></div><div><dt>Gemini CLI</dt><dd class="na">— not available</dd></div></dl></section>
+<section class="task"><h2>Lighten the conversation</h2><p>Summarize the exchange to free up room, or start fresh for a new task.</p><dl><div><dt>Claude Code</dt><dd><code>/compact</code> <code>/clear</code></dd></div><div><dt>Codex CLI</dt><dd><code>/compact</code> <code>/new</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/compress</code> <code>/clear</code></dd></div></dl></section>
+<section class="task"><h2>Go back</h2><p>Undo the last exchanges and, if needed, the file changes.</p><dl><div><dt>Claude Code</dt><dd><code>Esc Esc</code> <code>/rewind</code></dd></div><div><dt>Codex CLI</dt><dd><code>Esc Esc</code> <span class="out"><bdi>edit your previous message</bdi></span></dd></div><div><dt>Gemini CLI</dt><dd><code>Esc Esc</code> <code>/rewind</code></dd></div></dl></section>
+<section class="task"><h2>Pick up later</h2><p>Reopen an earlier conversation and continue where you left off.</p><dl><div><dt>Claude Code</dt><dd><code>/resume</code></dd></div><div><dt>Codex CLI</dt><dd><code>/resume</code> <code>codex resume</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/resume</code></dd></div></dl></section>
+<section class="task"><h2>Watch your usage</h2><p>Check what the session used and, depending on the tool, your account limits.</p><dl><div><dt>Claude Code</dt><dd><code>/usage</code></dd></div><div><dt>Codex CLI</dt><dd><code>/status</code> <code>/usage</code></dd></div><div><dt>Gemini CLI</dt><dd><code>/stats</code></dd></div></dl></section>
+<section class="task"><h2>Stop and quit</h2><p>Stop a running answer or close the tool.</p><dl><div><dt>Claude Code</dt><dd><code>Esc</code> <code>/exit</code></dd></div><div><dt>Codex CLI</dt><dd><code>Ctrl+C</code> <code>/exit</code></dd></div><div><dt>Gemini CLI</dt><dd><code>Ctrl+C</code> <code>/quit</code></dd></div></dl></section>
+<p class="src">Commands added each day appear under “New commands” on the main page.</p>
+<p class="src">Checked on Dec 22 2026 against the official documentation: <a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener noreferrer"><bdi>Claude Code</bdi></a>, <a href="https://developers.openai.com/codex/cli/slash-commands" target="_blank" rel="noopener noreferrer"><bdi>Codex CLI</bdi></a>, <a href="https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/commands.md" target="_blank" rel="noopener noreferrer"><bdi>Gemini CLI</bdi></a>.</p>
+</article>
+</div>
+<script>
+(()=>{
+const arts=[...document.querySelectorAll('article[data-lang]')],btns=[...document.querySelectorAll('[data-set]')];
+function show(code){const b=btns.find(x=>x.dataset.set===code)||btns[0];
+  arts.forEach(a=>{a.hidden=a.dataset.lang!==b.dataset.set;});
+  btns.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  document.documentElement.lang=b.dataset.set;document.documentElement.dir=b.dataset.dir;document.title=b.dataset.title;
+  try{localStorage.setItem('flash-lang',b.dataset.set);}catch(e){}}
+btns.forEach(b=>b.addEventListener('click',()=>show(b.dataset.set)));
+let saved=null;try{saved=localStorage.getItem('flash-lang');}catch(e){}
+show(saved||btns[0].dataset.set);
+})();
+</script><script>(()=>{if(location.protocol!=='https:')return;const e='https://dzsi.goatcounter.com/count',s=document.createElement('script');window.goatcounter={endpoint:e};s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter=e;document.head.appendChild(s);})();</script>
+</body>
+</html>

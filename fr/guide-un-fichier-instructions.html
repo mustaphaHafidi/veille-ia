@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un seul fichier d’instructions pour Claude Code, Codex et Gemini CLI · Le pouls de l’IA</title>
+<meta name="description" content="Tu utilises plusieurs assistants de code ? Écris tes règles une fois dans AGENTS.md, puis fais-les lire par les trois.">
+<link rel="canonical" href="https://www.dzsi.si/fr/guide-un-fichier-instructions.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Le pouls de l’IA">
+<meta property="og:title" content="Un seul fichier d’instructions pour Claude Code, Codex et Gemini CLI · Le pouls de l’IA">
+<meta property="og:description" content="Tu utilises plusieurs assistants de code ? Écris tes règles une fois dans AGENTS.md, puis fais-les lire par les trois.">
+<meta property="og:url" content="https://www.dzsi.si/fr/guide-un-fichier-instructions.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://www.dzsi.si/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ar" href="https://www.dzsi.si/ar/guide-un-fichier-instructions.html">
+<link rel="alternate" hreflang="fr" href="https://www.dzsi.si/fr/guide-un-fichier-instructions.html">
+<link rel="alternate" hreflang="en" href="https://www.dzsi.si/en/guide-un-fichier-instructions.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Un seul fichier d’instructions pour Claude Code, Codex et Gemini CLI · Le pouls de l’IA", "description": "Tu utilises plusieurs assistants de code ? Écris tes règles une fois dans AGENTS.md, puis fais-les lire par les trois.", "datePublished": "2026-12-25", "inLanguage": "fr", "mainEntityOfPage": "https://www.dzsi.si/fr/guide-un-fichier-instructions.html", "image": "https://www.dzsi.si/og.png", "author": {"@type": "Organization", "name": "Le pouls de l’IA", "url": "https://www.dzsi.si/"}, "publisher": {"@type": "Organization", "name": "Le pouls de l’IA", "url": "https://www.dzsi.si/"}}</script>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:"Plex Arabic";src:url("../fonts/IBMPlexSansArabic-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("../fonts/IBMPlexSansArabic-SemiBold.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("../fonts/IBMPlexSansArabic-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{--sky:#E4ECF2;--ink:#1A2433;--dial:#203650;--lamp:#F2A93B;--link:#2652BE;--muted:#566479;--glass:#C7D5E2;
+--display:"Bahnschrift","DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;
+--text:"Sitka Text","Iowan Old Style",Charter,Georgia,serif;
+--arabic:"Plex Arabic","IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--sky);color:var(--ink)}
+body{margin:0;font:1.125rem/1.65 var(--text);font-variant-numeric:lining-nums;-webkit-text-size-adjust:100%}
+[dir=rtl]:not(html){font-family:var(--arabic);font-size:1.1rem;line-height:1.9}
+a{color:var(--link);text-underline-offset:.18em}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.langs{display:flex;gap:.4rem;justify-content:flex-end;margin-bottom:1rem}
+.langs button{font:500 .95rem var(--display);background:none;border:1.5px solid var(--ink);color:var(--ink);
+border-radius:2rem;padding:.2rem .8rem;cursor:pointer}
+.langs button:lang(ar){font-family:var(--arabic)}
+.langs button[aria-pressed=true]{background:var(--ink);color:#fff}
+
+.tips{max-width:44rem;margin:0 auto;padding:clamp(1.25rem,4vw,2.5rem) 1.25rem 4rem;overflow-wrap:anywhere}
+.back{margin:0 0 .5rem;font:500 .95rem var(--display)}
+.tips h1{font:600 clamp(1.9rem,6.5vw,3rem)/1.1 var(--display);font-stretch:87.5%;margin:0}
+.lead{margin:.8rem 0 1.5rem;color:var(--muted)}
+.toc{margin:0 0 1.5rem;padding-inline-start:1.4rem}
+.toc a{display:inline-block;padding:.2rem 0}
+.card{border-top:1px solid rgba(26,36,51,.25);padding:1.1rem 0 .6rem}
+.card h2{font:600 1.35rem/1.3 var(--display);margin:0}
+.card .for{margin:.3rem 0;color:var(--muted);font-size:1rem}
+.card ol{margin:.4rem 0 .8rem;padding-inline-start:1.4rem}
+.card li+li{margin-top:.25rem}
+.label{margin:0 0 .25rem;font:500 .85rem var(--display);color:var(--muted)}
+.card pre{margin:0;background:#fff;border:1px solid rgba(26,36,51,.18);border-radius:6px;padding:.6rem .75rem;
+font:.9rem/1.55 Consolas,"Cascadia Mono",var(--arabic),monospace;white-space:pre-wrap;user-select:all;text-align:start}
+.src{margin:.6rem 0 0;font:400 .85rem var(--display);color:var(--muted)}
+[dir=rtl] :is(.tips h1,.card h2,.back,.label,.src){font-family:var(--arabic);font-stretch:normal;letter-spacing:0}
+[dir=rtl] .tips h1{font-weight:700;line-height:1.35}
+
+.arc{max-width:44rem;margin:0 auto;padding:clamp(1.25rem,4vw,2.5rem) 1.25rem 4rem;overflow-wrap:anywhere}
+.arc .bar,.arc nav,.arc footer{display:flex;flex-wrap:wrap;gap:0 1.25rem;font:500 .95rem var(--display)}
+.arc .bar a,.arc nav a,.arc footer a{display:inline-flex;align-items:center;min-height:2.75rem}
+.arc [aria-current]{font-weight:700;text-decoration:none}
+.arc nav{border-bottom:1px solid rgba(26,36,51,.25);margin-bottom:1.5rem}
+.arc footer{border-top:1px solid rgba(26,36,51,.25);margin-top:2.5rem;padding-top:.5rem}
+.arc h1{font:600 clamp(1.7rem,6vw,2.6rem)/1.15 var(--display);margin:0 0 1rem}
+.arc h2{font:600 1.3rem/1.3 var(--display);margin:2rem 0 .5rem}
+.arc .tips{max-width:none;padding:0;margin:0}
+.arc .news{list-style:none;margin:0;padding:0}
+.arc .news li{padding:.5rem 0}
+.arc .news a{display:block;color:inherit;text-decoration:none}
+.arc .news a:hover .t,.arc .news a:focus-visible .t{text-decoration:underline}
+.arc .news .src{display:block;margin:0;font:500 .82rem/1.4 var(--display);color:var(--muted)}
+.arc .news a .src{color:var(--link)}
+.arc .days{list-style:none;padding:0}
+.arc pre{margin:.6rem 0;padding:.75rem .9rem;background:#fff;border:1px solid rgba(26,36,51,.18);border-radius:6px;
+font:.88rem/1.55 Consolas,"Cascadia Mono",monospace;white-space:pre-wrap;text-align:left}
+.arc code{font:600 .88em Consolas,"Cascadia Mono",monospace;direction:ltr;unicode-bidi:isolate}
+.arc .checked{font:400 .9rem var(--display);color:var(--muted)}
+.arc .dev{margin:1rem 0;padding:.9rem 1.1rem;border:1.5px solid rgba(26,36,51,.2);border-radius:.6rem;
+background:rgba(255,255,255,.55)}
+.arc .dev h2{margin:0}
+.arc .dev ul{margin:.5rem 0 0;padding-inline-start:1.2rem}
+.arc .days li{border-top:1px solid rgba(26,36,51,.15);padding:.6rem 0}
+.arc .days a{display:block;font-weight:600}
+.arc .days span{font-size:.95rem;color:var(--muted)}
+[dir=rtl] :is(.arc h1,.arc h2,.arc nav,.arc footer){font-family:var(--arabic);font-stretch:normal;letter-spacing:0}
+</style>
+</head>
+<body>
+<div class="arc">
+<div class="bar" dir="ltr"><a href="../ar/guide-un-fichier-instructions.html" lang="ar">العربية</a> <a href="../fr/guide-un-fichier-instructions.html" lang="fr" aria-current="page">Français</a> <a href="../en/guide-un-fichier-instructions.html" lang="en">English</a></div>
+<nav><a href="../">Le flash du jour</a> <a href="./">Archives</a> <a href="pratiques.html">Bonnes pratiques</a></nav>
+<main>
+<h1>Un seul fichier d’instructions pour Claude Code, Codex et Gemini CLI</h1>
+<p>Tu utilises plusieurs assistants de code ? Écris tes règles une fois dans <code>AGENTS.md</code>, puis fais-les lire par les trois.</p>
+<h2>Écris <code>AGENTS.md</code> à la racine du projet</h2><p>Mets ce que l’assistant ne peut pas deviner : les commandes, les conventions, les interdits et la preuve attendue avant de dire « fini ».</p><p>Un exemple à adapter :</p>
+<pre dir="ltr"># AGENTS.md
+
+## Commands
+- Test: npm test
+- Build: npm run build
+
+## Rules
+- Follow the closest existing file; do not add a dependency without asking.
+- Never commit secrets or .env files.
+
+## Done means
+- Tests pass and you show the output.</pre>
+<h2>Codex : rien à configurer</h2><p>Codex lit d’abord <code>~/.codex/AGENTS.md</code> (tes préférences), puis les <code>AGENTS.md</code> depuis la racine du dépôt Git jusqu’au dossier courant. Le plus proche du dossier courant l’emporte.</p><p>Les fichiers du projet sont limités par défaut à 32 KiB au total (<code>project_doc_max_bytes</code>).</p>
+<h2>Claude Code : attention à <code>CLAUDE.md</code></h2><p>Depuis la version 2.1.277, Claude Code lit <code>AGENTS.md</code> s’il n’y a ni <code>CLAUDE.md</code> ni <code>CLAUDE.local.md</code> dans le dossier courant ou au-dessus. Ton <code>~/.claude/CLAUDE.md</code> personnel ne compte pas.</p><p>Si tu as un <code>CLAUDE.md</code>, <code>AGENTS.md</code> est ignoré par défaut : importe-le avec cette ligne en haut du fichier.</p><p>Certaines sessions antérieures à la version 2.1.281 ne lisaient que <code>CLAUDE.md</code> : mets Claude Code à jour.</p>
+<pre dir="ltr">@AGENTS.md</pre>
+<h2>Gemini CLI : un réglage</h2><p>Gemini CLI lit <code>GEMINI.md</code> par défaut. Dans son fichier <code>settings.json</code>, ajoute <code>AGENTS.md</code> à la liste des noms de fichiers.</p>
+<pre dir="ltr">{
+  &quot;context&quot;: {
+    &quot;fileName&quot;: [&quot;AGENTS.md&quot;, &quot;GEMINI.md&quot;]
+  }
+}</pre>
+<h2>Garde-le court</h2><p>La documentation de Claude Code conseille moins de 200 lignes : un fichier long consomme du contexte et il est moins bien suivi.</p><p>Relis-le de temps en temps : si deux règles se contredisent, l’assistant peut en choisir une au hasard.</p>
+<h2>Vérifie qu’il est bien lu</h2><p>Claude Code (depuis 2.1.280) : tape <code>/memory</code> et cherche le chemin de <code>AGENTS.md</code> dans la liste.</p><p>Gemini CLI : tape <code>/memory show</code>.</p><p>Codex : demande-lui de résumer les instructions qu’il a chargées.</p>
+<p class="checked">Sources : <a href="https://code.claude.com/docs/en/memory" target="_blank" rel="noopener noreferrer"><bdi>Claude Code : memory</bdi></a>, <a href="https://developers.openai.com/codex/guides/agents-md" target="_blank" rel="noopener noreferrer"><bdi>Codex : AGENTS.md</bdi></a>, <a href="https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/gemini-md.md" target="_blank" rel="noopener noreferrer"><bdi>Gemini CLI : GEMINI.md</bdi></a> (25 déc.)</p>
+</main>
+<footer><a href="apropos.html">À propos</a> <a href="confidentialite.html">Confidentialité</a></footer>
+</div><script>(()=>{if(location.protocol!=='https:')return;const e='https://dzsi.goatcounter.com/count',s=document.createElement('script');window.goatcounter={endpoint:e};s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter=e;document.head.appendChild(s);})();</script>
+</body>
+</html>
